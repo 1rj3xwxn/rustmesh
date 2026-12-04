@@ -8,7 +8,7 @@ more_cta = "WhatsApp 咨询我们"
 
 [[items]]
 question = "为什么用 Rust 做网站，而不是 WordPress？"
-answer = "速度、安全、低成本。Rust 网站加载更快，能提升 Google 排名和广告质量得分；没有 WordPress 那种插件漏洞，不怕被黑；托管费用只是零头。这也是 AWS、Cloudflare、Discord、微软都在使用 Rust 的原因。"
+answer = "官网多数用 Zola 生成静态页面，商城和后台再用 Axum 写接口。WordPress 用插件和后台改内容。用哪一种，写在报价单里。"
 
 [[items]]
 question = "做企业官网用 Rust 会不会大材小用？"
@@ -16,11 +16,11 @@ answer = "不会。官网和外贸站我们使用 Zola（Rust 编写的静态网
 
 [[items]]
 question = "我可以自己更新产品和内容吗？"
-answer = "可以。中英文的文字、图片、产品和博客都能自己修改，无需写代码。我们还会为您的团队录制简短的培训视频。"
+answer = "文字、图片和产品按项目约定的方式修改。交接时会说明怎么改。"
 
 [[items]]
 question = "代码和网站归谁所有？"
-answer = "100% 归您所有。代码存放在您自己的 GitHub 账户中，域名注册在您的名下，绝不绑定。"
+answer = "代码放在您的 GitHub 账户，域名登记在您名下。"
 
 [[items]]
 question = "如何付款？"
@@ -28,12 +28,12 @@ answer = "开工付 50% 定金，上线付 50% 尾款；大型项目按里程碑
 
 [[items]]
 question = "网站能在 Google 上排名吗？能配合 Google Ads 吗？"
-answer = "能。每个网站都内置技术 SEO（规范 URL、站点地图、结构化数据、多语言 hreflang），并配置好 Google Analytics 4 和 Google Ads 转化追踪。"
+answer = "网站会带上规范网址、站点地图、结构化数据和中英文标记，并接上 Google Analytics 与广告转化追踪。排名还要看关键词和页面内容。"
 
 [[items]]
 question = "如果对设计不满意怎么办？"
-answer = "开发前您会先确认可交互原型，设计阶段不限修改次数。如果首轮设计后仍无法达成一致，定金全额退还。"
+answer = "开发前先看设计稿。修改次数写在报价单里。设计稿确认之后，再做已约定的页面。"
 
 [[items]]
 question = "上线之后呢？"
-answer = "所有套餐都包含 14–90 天免费售后。之后可以选择月度运维服务，也可以凭完整文档由您自己的团队接手。"
+answer = "入门版含 14 天、增长版含 30 天、平台版含 90 天的小改和问题修复。之后可以按月维护，也可以把说明交给您自己的团队。"

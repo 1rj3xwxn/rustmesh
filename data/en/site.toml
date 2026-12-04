@@ -1,8 +1,8 @@
 # Page chrome and short sections (English).
 
 [meta]
-title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
-description = "Bilingual websites, online stores and web apps for exporters, built with Rust. Scope and price are confirmed in writing before work starts, and the code goes to your GitHub."
+title = "RustMesh — Websites for exporters"
+description = "Multilingual websites, online stores and web apps for exporters, built with Rust. Scope and price are confirmed in writing before work starts, and the code goes to your GitHub."
 
 [nav]
 services = "Services"
@@ -19,19 +19,19 @@ skip = "Skip to content"
 
 [hero]
 eyebrow = "Rust web development studio"
-title = "Websites that win"
-title_accent = "global buyers."
-subtitle = "We build bilingual websites, online stores and web apps for exporters in Rust. Scope and price are written down before work starts, and the code goes to your GitHub."
+title = "A website for overseas buyers,"
+title_accent = "with products, specs and a way to enquire."
+subtitle = "We build multilingual websites, online stores and web apps for exporters in Rust. Scope and price are written down before work starts, and the code goes to your GitHub."
 primary_cta = "Get a free quote on WhatsApp"
 secondary_cta = "See our work"
-proof = ["Reply within 1 hour", "Fixed price, no surprises", "You own 100% of the code"]
+proof = ["Contact by WhatsApp or email", "Scope and price written in the quote", "Code goes to your GitHub"]
 metric_speed = "Avg. page load"
 metric_score = "Lighthouse score"
 code_caption = "Example code, showing the stack we use"
 
 [trust]
-label = "Rust runs critical systems at"
-names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
+label = "Tools used on projects"
+names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
 
 [stats]
 items = [
@@ -48,16 +48,16 @@ visit = "Visit live site"
 title = "How we work together"
 items = [
   { title = "Design approval first", text = "You approve a clickable prototype before we write a single line of code." },
-  { title = "Full refund guarantee", text = "Not happy after the first design round? We refund your deposit in full." },
-  { title = "Free support after launch", text = "Bug fixes and small changes are included for 14–90 days, depending on your plan." },
+  { title = "Revisions are listed in the quote", text = "Before the design is confirmed, changes follow the written quote." },
+  { title = "Small changes after launch", text = "Launch includes 14 days, Growth 30 days, Platform 90 days, for small edits and fixes." },
 ]
 
 [contact]
 eyebrow = "Start your project"
-title = "Tell us what you need. Get a fixed quote within 24 hours."
-subtitle = "Send a quick brief below or message us on WhatsApp. A senior developer, not a salesperson, will reply."
+title = "Tell us what you need. You get a written quote after we confirm it."
+subtitle = "Send a brief below or message us on WhatsApp. The person who replies works on the project."
 whatsapp_cta = "Chat on WhatsApp"
-whatsapp_note = "Usually replies within 1 hour"
+whatsapp_note = "Reply by WhatsApp"
 email_note = "For detailed briefs and attachments"
 form_title = "Project brief"
 name = "Your name"
@@ -83,10 +83,10 @@ details = "Details"
 default_message = "Hi RustMesh! I'm interested in building a website. Can we talk?"
 plan_message = "Hi RustMesh! I'm interested in the {plan} plan. Can we talk?"
 float_label = "Chat with us"
-float_note = "We reply fast"
+float_note = "WhatsApp"
 
 [footer]
-tagline = "High-performance websites and web apps, engineered in Rust."
+tagline = "Websites, stores and web apps built with Rust."
 privacy = "Privacy Policy"
 rights = "All rights reserved."
 

@@ -8,7 +8,7 @@ more_cta = "Ask us on WhatsApp"
 
 [[items]]
 question = "Why build a website in Rust instead of WordPress?"
-answer = "Speed, security and low running costs. Rust sites load faster, which improves Google rankings and ad Quality Score. They also avoid the plugin vulnerabilities that get WordPress sites hacked, and they cost a fraction to host. That's why AWS, Cloudflare, Discord and Microsoft rely on Rust."
+answer = "Company sites are usually static pages from Zola. Stores and admin areas use Axum for the API. WordPress uses plugins and a dashboard. The quote says which one the project uses."
 
 [[items]]
 question = "Isn't Rust overkill for a company website?"
@@ -16,11 +16,11 @@ answer = "Not with the right tools. For marketing and export sites we use Zola, 
 
 [[items]]
 question = "Can I update products and content myself?"
-answer = "Yes. You can edit text, images, products and blog posts in both languages without any code. We also record a short training video for your team."
+answer = "Text, images and products are edited in the way the project agrees. The handover explains how."
 
 [[items]]
 question = "Who owns the code and the website?"
-answer = "You do, 100%. The code lives in your own GitHub account, and the domain is registered in your name. No lock-in, ever."
+answer = "The code sits in your GitHub account, and the domain is registered in your name."
 
 [[items]]
 question = "How do payments work?"
@@ -28,12 +28,12 @@ answer = "50% deposit to start and 50% on launch. Larger projects are split into
 
 [[items]]
 question = "Will my site rank on Google and work with Google Ads?"
-answer = "Yes. Every site ships with technical SEO (clean URLs, sitemap, schema markup and hreflang for multiple languages), Google Analytics 4 and Google Ads conversion tracking already set up."
+answer = "The site includes clean URLs, a sitemap, structured data and language tags, plus Google Analytics and ads conversion tracking. Rankings also depend on the keywords and the page content."
 
 [[items]]
 question = "What if I'm not happy with the design?"
-answer = "You approve a clickable prototype before development starts, and design revisions are unlimited until you're happy. If we can't agree on a direction after the first round, we refund your deposit in full."
+answer = "You see the design before development. The number of revisions is written in the quote. After the design is confirmed, we build the pages that were agreed."
 
 [[items]]
 question = "What happens after launch?"
-answer = "Every plan includes 14 to 90 days of free support. After that you can choose an optional monthly care plan, or take over in-house with our full documentation."
+answer = "Launch includes 14 days, Growth 30 days and Platform 90 days of small edits and fixes. After that you can add monthly care, or take the notes and continue with your own team."

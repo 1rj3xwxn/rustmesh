@@ -3,7 +3,7 @@
 [heading]
 eyebrow = "Our Rust stack"
 title = "The modern Rust web stack, picked for production."
-intro = "We use the most widely adopted, actively maintained tools in the Rust ecosystem, never experimental toys."
+intro = "We use Rust tools that have documentation and are still being updated."
 
 [[layers]]
 name = "Frontend & UI"
@@ -12,35 +12,35 @@ tools = [
   { name = "Leptos", role = "Full-stack framework: fine-grained reactivity, SSR + hydration, server functions." },
   { name = "Dioxus", role = "One codebase for web, desktop and mobile, with a React-like developer experience." },
   { name = "Yew", role = "Mature component-based WebAssembly framework for rich single-page apps." },
-  { name = "Zola", role = "Lightning-fast static site generator for marketing sites and blogs." },
+  { name = "Zola", role = "Static site generator for company sites, marketing pages and blogs." },
 ]
 
 [[layers]]
 name = "Backend & APIs"
-description = "Async, memory-safe services that handle huge traffic on small servers."
+description = "Async services for website APIs."
 tools = [
   { name = "Axum", role = "Ergonomic web framework from the Tokio team, built on Tower middleware." },
-  { name = "Actix Web", role = "Battle-tested framework, consistently near the top of the TechEmpower benchmarks." },
-  { name = "Tokio", role = "The industry-standard async runtime behind most production Rust services." },
-  { name = "Serde", role = "Zero-cost serialization for JSON, TOML and every other common format." },
+  { name = "Actix Web", role = "Another widely used web framework." },
+  { name = "Tokio", role = "A widely used async runtime." },
+  { name = "Serde", role = "Reads and writes JSON, TOML and other common formats." },
 ]
 
 [[layers]]
 name = "Data & Storage"
-description = "Queries checked at compile time, so whole classes of bugs never ship."
+description = "Queries can be checked against the database at compile time."
 tools = [
   { name = "SQLx", role = "Async SQL toolkit that verifies queries against your real database at compile time." },
   { name = "SeaORM", role = "Async, dynamic ORM for rapid CRUD and admin back-offices." },
-  { name = "PostgreSQL", role = "Our default relational database, reliable and feature-rich." },
+  { name = "PostgreSQL", role = "The relational database projects use by default." },
   { name = "Redis", role = "Caching, sessions, rate limiting and job queues." },
 ]
 
 [[layers]]
 name = "Quality & Operations"
-description = "Automated checks on every commit, with full visibility in production."
+description = "Logs and releases can be wired into the project."
 tools = [
-  { name = "Cargo + Clippy", role = "Formatting, linting and dependency management enforced in CI." },
+  { name = "Cargo + Clippy", role = "Formats and checks the code." },
   { name = "tracing + OpenTelemetry", role = "Structured logs, metrics and distributed traces." },
-  { name = "Docker", role = "Tiny static binaries in minimal containers, deployable anywhere." },
-  { name = "GitHub Actions", role = "CI/CD pipelines for tests, security audits and zero-downtime releases." },
+  { name = "Docker", role = "Packages the program into a container for deployment." },
+  { name = "GitHub Actions", role = "Runs tests and releases." },
 ]

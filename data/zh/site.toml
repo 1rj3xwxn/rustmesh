@@ -1,8 +1,8 @@
 # 页面框架与短区块（中文）。
 
 [meta]
-title = "RustMesh — 高性能外贸独立站与网站开发 | Rust 技术打造"
-description = "为出口企业做中英双语网站、商城和 Web 应用。开工前书面确认范围和价格，源码交到您的 GitHub。"
+title = "RustMesh — 出口企业的多语言网站"
+description = "为出口企业做多语言网站、商城和 Web 应用。开工前书面确认范围和价格，源码交到您的 GitHub。"
 
 [nav]
 services = "服务"
@@ -19,19 +19,19 @@ skip = "跳到正文"
 
 [hero]
 eyebrow = "Rust 网站开发工作室"
-title = "网站，让海外买家"
-title_accent = "主动找上门。"
-subtitle = "我们用 Rust 为出口企业做中英双语网站、商城和 Web 应用。范围和价格在开工前写成文字，源码交到您的 GitHub。"
+title = "给海外买家看的网站，"
+title_accent = "写上产品、规格和联系方式。"
+subtitle = "我们用 Rust 为出口企业做多语言网站、商城和 Web 应用。范围和价格在开工前写成文字，源码交到您的 GitHub。"
 primary_cta = "WhatsApp 免费咨询"
 secondary_cta = "查看案例"
-proof = ["1 小时内回复", "固定报价，无隐形收费", "源码 100% 归您所有"]
+proof = ["通过 WhatsApp 或邮件联系", "范围和价格写成报价单", "源码放在您的 GitHub"]
 metric_speed = "平均加载时间"
 metric_score = "Lighthouse 评分"
 code_caption = "示例代码，用来说明技术选型"
 
 [trust]
-label = "这些公司都在核心系统中使用 Rust"
-names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
+label = "项目里会用到的工具"
+names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
 
 [stats]
 items = [
@@ -48,16 +48,16 @@ visit = "访问网站"
 title = "合作方式"
 items = [
   { title = "先确认设计，再开发", text = "可交互原型经您确认后，我们才开始写代码。" },
-  { title = "不满意全额退款", text = "首轮设计后如不满意，定金全额退还。" },
-  { title = "上线后免费售后", text = "根据套餐提供 14–90 天免费修复与小改动。" },
+  { title = "修改次数写在报价单里", text = "设计稿确认前，改动范围以报价单为准。" },
+  { title = "上线后的小改", text = "入门版 14 天、增长版 30 天、平台版 90 天，只含小改和问题修复。" },
 ]
 
 [contact]
 eyebrow = "开始您的项目"
-title = "告诉我们您的需求，24 小时内给出固定报价。"
-subtitle = "填写下方需求表，或直接在 WhatsApp 上联系我们。回复您的是资深开发工程师，不是销售。"
+title = "告诉我们您的需求，确认后给出书面报价。"
+subtitle = "填写下方需求表，或通过 WhatsApp 联系。回复的人负责做这个项目。"
 whatsapp_cta = "WhatsApp 联系我们"
-whatsapp_note = "通常 1 小时内回复"
+whatsapp_note = "通过 WhatsApp 回复"
 email_note = "适合发送详细需求和附件"
 form_title = "项目需求"
 name = "您的称呼"
@@ -83,10 +83,10 @@ details = "详情"
 default_message = "您好 RustMesh！我想做一个网站，想咨询一下。"
 plan_message = "您好 RustMesh！我对「{plan}」套餐感兴趣，想咨询一下。"
 float_label = "在线咨询"
-float_note = "快速回复"
+float_note = "WhatsApp"
 
 [footer]
-tagline = "用 Rust 打造的高性能网站与 Web 应用。"
+tagline = "用 Rust 做的网站、商城和 Web 应用。"
 privacy = "隐私政策"
 rights = "保留所有权利。"
 

@@ -2,24 +2,24 @@
 
 [heading]
 eyebrow = "价格"
-title = "大厂品质，工作室价格。"
-intro = "固定价格，无隐形收费；免费托管，没有每月服务器费。每个项目开工前都会提供书面报价。"
-popular = "最受欢迎"
+title = "套餐价格写在下面。"
+intro = "每个套餐是一次性价格。页面数量、语言和售后天数写在套餐里。开工前再确认一份书面报价。静态官网可以放到 GitHub Pages；需要服务器时，费用另写在报价里。"
+popular = "推荐方案"
 cta = "立即咨询"
 
 [[plans]]
 name = "入门版"
 price = "¥1,999"
 price_note = "一次性"
-audience = "适合需要快速获客官网的中小企业。"
-timeline = "7–10 天上线"
+audience = "适合先做一版小体量官网的企业。"
+timeline = "参考工期 7–10 天"
 featured = false
 features = [
   "最多 6 个页面，Zola 静态网站",
   "定制设计，移动端优先",
   "上线前做 Lighthouse 检查和站内 SEO",
   "WhatsApp、询盘表单与数据分析",
-  "免费配置托管",
+  "协助连接到 GitHub Pages 或你指定的托管",
   "14 天免费售后",
 ]
 
@@ -28,7 +28,7 @@ name = "增长版"
 price = "¥5,999"
 price_note = "一次性"
 audience = "适合需要双语官网与后台管理的外贸企业。"
-timeline = "3–4 周上线"
+timeline = "参考工期 3–4 周"
 featured = true
 features = [
   "包含入门版全部内容",
@@ -52,7 +52,7 @@ features = [
   "整洁架构 Cargo workspace",
   "电商、支付与会员系统",
   "REST / GraphQL API 与 WebSocket",
-  "压力测试与安全审计",
+  "上线前检查接口和依赖",
   "监控、日志与告警",
   "90 天免费售后",
 ]

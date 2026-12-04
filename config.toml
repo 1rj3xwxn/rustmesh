@@ -3,8 +3,8 @@
 # Docs: https://www.getzola.org/documentation/getting-started/configuration/
 
 base_url = "https://www.rustmesh.dev"
-title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
-description = "Bilingual websites, online stores and web apps for exporters, built with Rust."
+title = "RustMesh — Websites for exporters"
+description = "Multilingual websites, online stores and web apps for exporters, built with Rust."
 default_language = "en"
 
 compile_sass = false
@@ -15,8 +15,8 @@ generate_sitemap = true
 generate_robots_txt = true
 
 [languages.zh]
-title = "RustMesh — 高性能外贸独立站与网站开发"
-description = "为出口企业做中英双语网站、商城和 Web 应用。"
+title = "RustMesh — 出口企业的多语言网站"
+description = "为出口企业做多语言网站、商城和 Web 应用。"
 generate_feeds = false
 build_search_index = false
 

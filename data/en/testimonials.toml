@@ -3,7 +3,7 @@
 [heading]
 eyebrow = "What you can check"
 title = "Things you can verify yourself."
-intro = "This page shows no ratings and no customer quotes. These four points are part of every project."
+intro = "These four points are written into the quote and the handover."
 
 [[items]]
 title = "The case sites open"
@@ -19,4 +19,4 @@ text = "The repository sits in your account, and the domain is registered in you
 
 [[items]]
 title = "Delivery matches what was confirmed"
-text = "You receive the pages and features that were confirmed. Inquiry volume, rankings and conversion rate are not part of the promise."
+text = "You receive the pages and features confirmed in writing."

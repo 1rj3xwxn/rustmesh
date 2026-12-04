@@ -11,7 +11,7 @@ client = "Injetron"
 industry = "Diesel fuel injection · B2B export"
 url = "https://injetron.com/"
 image = "injetron.jpg"
-summary = "A dark, industrial brand site for a diesel injector supplier, with a bilingual product catalog and a WhatsApp-first inquiry flow that connects buyers straight to sales."
+summary = "An industrial site for a diesel injector supplier, with a bilingual product catalog and a WhatsApp inquiry link beside the products."
 highlights = ["English / 中文", "Product catalog", "WhatsApp leads"]
 
 [[items]]

@@ -2,20 +2,18 @@
 
 [heading]
 eyebrow = "How we work"
-title = "A proven software engineering process, from brief to growth."
-intro = "We follow a standard software development lifecycle with agile sprints. You always know what's happening, what's next and what you'll receive."
+title = "From the brief to launch."
+intro = "The work moves through brief, design, build, checks and launch. Each stage has something you can look at."
 deliverables_label = "Deliverables"
 standards_title = "Engineering standards on every project"
 
 standards = [
-  "cargo fmt + clippy with zero warnings",
-  "Unit, integration and E2E tests in CI",
-  "cargo audit + cargo deny security checks",
-  "OWASP Top 10 review before launch",
-  "Core Web Vitals and Lighthouse checked before launch",
-  "WCAG 2.1 AA accessibility",
-  "Code review on every pull request",
-  "Architecture Decision Records (ADRs)",
+  "cargo fmt and clippy run before a change is merged",
+  "Tests named in the quote run in CI",
+  "Forms, links and dependencies are checked before launch",
+  "Pages are looked at with Lighthouse before launch",
+  "Images have alt text, and buttons work from the keyboard",
+  "Changes are read before they are merged",
 ]
 
 [[phases]]
@@ -45,17 +43,17 @@ deliverables = ["Weekly staging demo", "Sprint report", "Code on your GitHub"]
 [[phases]]
 title = "Quality assurance"
 duration = "Every sprint"
-summary = "Automated tests, security audits and performance budgets enforced in CI, then cross-browser and real-device testing."
+summary = "Checks follow the quote, then the pages are opened on a phone and a desktop browser."
 deliverables = ["Test notes", "Page check notes", "Dependency security check"]
 
 [[phases]]
 title = "Launch & handover"
 duration = "Launch day"
-summary = "Zero-downtime deployment via CI/CD, with SEO setup, analytics, conversion tracking and full documentation."
-deliverables = ["Production launch", "Docs & runbook", "Training video"]
+summary = "Release through CI/CD, add a sitemap and analytics, and hand over a short note on how to edit the content."
+deliverables = ["Production launch", "Handover note", "How to edit the content"]
 
 [[phases]]
-title = "Maintenance & growth"
+title = "After launch"
 duration = "Ongoing"
 summary = "Free support after launch, then optional monthly care for content updates, security maintenance and regular backups."
 deliverables = ["Free support period", "Content and security updates", "Backup log"]

@@ -2,13 +2,13 @@
 
 [heading]
 eyebrow = "Services"
-title = "Everything you need to sell online, built to last."
-intro = "From a one-week landing page to a full SaaS platform, every project gets the same senior engineering."
+title = "What we can build."
+intro = "Landing pages, company sites, stores and web apps. The schedule is written in the quote."
 
 [[items]]
 icon = "globe"
 title = "B2B export websites"
-summary = "Multilingual sites for manufacturers and exporters, with product catalogs, spec sheets and WhatsApp-first inquiry flows that turn overseas visitors into buyers."
+summary = "Multilingual sites for manufacturers and exporters, with product catalogs, spec sheets and a WhatsApp inquiry link on the same pages."
 
 [[items]]
 icon = "bolt"
@@ -18,17 +18,17 @@ summary = "Static pages generated with Zola, suitable for Google Ads: small page
 [[items]]
 icon = "cart"
 title = "E-commerce stores"
-summary = "Online stores with a Rust API, multi-currency checkout via Stripe and PayPal, and pages that stay fast during traffic spikes."
+summary = "Online stores with a Rust API, and multi-currency checkout via Stripe and PayPal."
 
 [[items]]
 icon = "layers"
 title = "Web apps and portals"
-summary = "Customer portals, dashboards and booking systems built with Leptos and Axum, with type safety from the database to the browser."
+summary = "Customer portals, dashboards and booking systems built with Leptos and Axum."
 
 [[items]]
 icon = "refresh"
 title = "Redesign and migration"
-summary = "Move slow WordPress, PHP or Node sites to Rust step by step, cutting load times and server bills without a risky big-bang rewrite."
+summary = "Move a WordPress, PHP or Node site over page by page. The old site can stay online while that happens."
 
 [[items]]
 icon = "wrench"

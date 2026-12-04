@@ -2,13 +2,13 @@
 
 [heading]
 eyebrow = "服务"
-title = "在线获客所需的一切，经久耐用。"
-intro = "从一周上线的落地页到完整的 SaaS 平台，每个项目都由资深工程师负责。"
+title = "可以做的几类网站。"
+intro = "落地页、官网、商城和 Web 应用都可以做，工期写在报价单里。"
 
 [[items]]
 icon = "globe"
 title = "外贸独立站 / B2B 官网"
-summary = "为工厂和出口企业打造多语言官网：产品目录、参数规格、WhatsApp 优先的询盘流程，把海外访客变成采购商。"
+summary = "为工厂和出口企业做多语言官网：产品目录、规格和 WhatsApp 询盘入口放在同一套页面里。"
 
 [[items]]
 icon = "bolt"
@@ -18,17 +18,17 @@ summary = "基于 Zola 生成的静态页面，适合投放 Google Ads：页面�
 [[items]]
 icon = "cart"
 title = "跨境电商商城"
-summary = "Rust API 驱动的在线商城，支持多币种结算（Stripe、PayPal），流量高峰期依然流畅。"
+summary = "用 Rust 写接口的在线商城，可用 Stripe、PayPal 做多币种结算。"
 
 [[items]]
 icon = "layers"
 title = "Web 应用与客户门户"
-summary = "使用 Leptos + Axum 构建客户门户、数据看板和预约系统，从数据库到浏览器全程类型安全。"
+summary = "用 Leptos 和 Axum 做客户门户、数据看板和预约系统。"
 
 [[items]]
 icon = "refresh"
 title = "网站改版与迁移"
-summary = "将缓慢的 WordPress、PHP 或 Node 网站逐步迁移到 Rust，降低加载时间和服务器费用，避免推倒重来的风险。"
+summary = "把 WordPress、PHP 或 Node 网站按页面逐步换成现在这套做法，旧网站可以先继续开着。"
 
 [[items]]
 icon = "wrench"

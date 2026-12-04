@@ -2,24 +2,24 @@
 
 [heading]
 eyebrow = "Pricing"
-title = "Agency quality. Freelancer prices."
-intro = "Fixed prices with no hidden fees, and free hosting so there are no monthly bills. Every project gets a written quote before any work begins."
-popular = "Most popular"
+title = "Prices are listed below."
+intro = "Each plan is a one-time price. Page count, languages and support days are listed on the plan. A written quote confirms them before work starts. A static company site can go on GitHub Pages. If a server is needed, its cost is written in the quote."
+popular = "Suggested plan"
 cta = "Get started"
 
 [[plans]]
 name = "Launch"
 price = "$299"
 price_note = "one-time"
-audience = "For small businesses that need a fast, lead-winning site."
-timeline = "Live in 7–10 days"
+audience = "For a small first website."
+timeline = "About 7–10 days"
 featured = false
 features = [
   "Up to 6 pages, Zola static site",
   "Custom design, mobile-first",
   "Lighthouse check and on-page SEO before launch",
   "WhatsApp, inquiry form and analytics",
-  "Free hosting setup",
+  "Help connecting GitHub Pages or hosting you choose",
   "14 days of free support",
 ]
 
@@ -28,7 +28,7 @@ name = "Growth"
 price = "$899"
 price_note = "one-time"
 audience = "For exporters and brands that need a bilingual site with a CMS."
-timeline = "Live in 3–4 weeks"
+timeline = "About 3–4 weeks"
 featured = true
 features = [
   "Everything in Launch",
@@ -52,7 +52,7 @@ features = [
   "Clean-architecture Cargo workspace",
   "E-commerce, payments and user accounts",
   "REST / GraphQL API and WebSockets",
-  "Load testing and security audit",
+  "API and dependency checks before launch",
   "Monitoring, logging and alerting",
   "90 days of free support",
 ]

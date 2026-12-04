@@ -11,7 +11,7 @@ client = "Injetron"
 industry = "柴油燃油喷射 · B2B 出口"
 url = "https://injetron.com/"
 image = "injetron.jpg"
-summary = "为柴油喷油器供应商打造的工业风品牌官网：中英双语产品目录，WhatsApp 优先的询盘流程，让买家直达销售。"
+summary = "为柴油喷油器供应商做的工业风官网：中英双语产品目录，WhatsApp 询盘入口和产品放在同一页。"
 highlights = ["中英双语", "产品目录", "WhatsApp 询盘"]
 
 [[items]]

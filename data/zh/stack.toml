@@ -3,7 +3,7 @@
 [heading]
 eyebrow = "Rust 技术栈"
 title = "现代 Rust Web 技术栈，为生产环境精选。"
-intro = "我们只使用 Rust 生态中采用最广、维护最活跃的工具，绝不拿实验性框架冒险。"
+intro = "选用文档齐全、目前还在更新的 Rust 工具。"
 
 [[layers]]
 name = "前端与界面"
@@ -12,35 +12,35 @@ tools = [
   { name = "Leptos", role = "全栈框架：细粒度响应式、SSR + 水合、服务端函数。" },
   { name = "Dioxus", role = "一套代码同时覆盖 Web、桌面和移动端，开发体验类似 React。" },
   { name = "Yew", role = "成熟的组件化 WebAssembly 框架，适合复杂单页应用。" },
-  { name = "Zola", role = "极速静态网站生成器，适合官网、营销站和博客。" },
+  { name = "Zola", role = "用来生成官网、营销页和博客的静态站点工具。" },
 ]
 
 [[layers]]
 name = "后端与 API"
-description = "异步、内存安全的服务，用小服务器扛住大流量。"
+description = "用来写网站的接口和服务。"
 tools = [
   { name = "Axum", role = "Tokio 团队出品的 Web 框架，基于 Tower 中间件生态。" },
-  { name = "Actix Web", role = "久经考验，长期位居 TechEmpower 性能榜前列。" },
-  { name = "Tokio", role = "Rust 异步运行时的行业标准，支撑绝大多数生产服务。" },
-  { name = "Serde", role = "零开销序列化，支持 JSON、TOML 等所有常见格式。" },
+  { name = "Actix Web", role = "另一个常用的 Web 框架。" },
+  { name = "Tokio", role = "Rust 里常用的异步运行时。" },
+  { name = "Serde", role = "用来读写 JSON、TOML 等格式。" },
 ]
 
 [[layers]]
 name = "数据与存储"
-description = "SQL 在编译期校验，整类 Bug 根本不会上线。"
+description = "查询语句可以在编译时对照数据库检查。"
 tools = [
   { name = "SQLx", role = "异步 SQL 工具包，编译期对照真实数据库校验查询语句。" },
   { name = "SeaORM", role = "异步动态 ORM，快速构建增删改查和管理后台。" },
-  { name = "PostgreSQL", role = "默认关系型数据库，稳定可靠、功能强大。" },
+  { name = "PostgreSQL", role = "项目默认使用的关系型数据库。" },
   { name = "Redis", role = "缓存、会话、限流与任务队列。" },
 ]
 
 [[layers]]
 name = "质量与运维"
-description = "每次提交自动检查，生产环境全面可观测。"
+description = "日志和发布可以接到项目里。"
 tools = [
-  { name = "Cargo + Clippy", role = "代码格式化、静态检查与依赖管理，在 CI 中强制执行。" },
+  { name = "Cargo + Clippy", role = "用来格式化和检查代码。" },
   { name = "tracing + OpenTelemetry", role = "结构化日志、指标和分布式链路追踪。" },
-  { name = "Docker", role = "极小的静态二进制 + 精简容器，随处部署。" },
-  { name = "GitHub Actions", role = "CI/CD 流水线：测试、安全审计、零停机发布。" },
+  { name = "Docker", role = "把程序打包成容器再部署。" },
+  { name = "GitHub Actions", role = "用来跑测试和发布。" },
 ]

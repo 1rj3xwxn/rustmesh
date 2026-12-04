@@ -2,20 +2,18 @@
 
 [heading]
 eyebrow = "开发流程"
-title = "标准化软件工程流程，从需求到增长。"
-intro = "我们遵循标准的软件开发生命周期（SDLC），以敏捷迭代推进。您始终清楚当前进度、下一步计划和每个阶段的交付物。"
+title = "从需求到上线。"
+intro = "按需求、设计、开发、测试、上线这几个阶段推进。每个阶段有一份可以查看的交付物。"
 deliverables_label = "交付物"
 standards_title = "每个项目都执行的工程标准"
 
 standards = [
-  "cargo fmt + clippy 零警告",
-  "单元测试、集成测试、端到端测试纳入 CI",
-  "cargo audit + cargo deny 依赖安全检查",
-  "上线前 OWASP Top 10 安全审查",
-  "上线前检查 Core Web Vitals 和 Lighthouse",
-  "WCAG 2.1 AA 无障碍标准",
-  "每个 Pull Request 必须代码评审",
-  "架构决策记录（ADR）",
+  "提交前运行 cargo fmt 和 clippy",
+  "报价单里约定的测试放进 CI",
+  "上线前检查表单、链接和依赖",
+  "上线前用 Lighthouse 看一遍页面",
+  "图片写替代文字，按钮可以用键盘操作",
+  "改动阅读后再合并",
 ]
 
 [[phases]]
@@ -45,17 +43,17 @@ deliverables = ["每周演示环境", "迭代报告", "代码托管在您的 Git
 [[phases]]
 title = "质量保证"
 duration = "每个迭代"
-summary = "自动化测试、安全审计和性能预算在 CI 中强制执行，并进行多浏览器、真机测试。"
+summary = "按报价单里的测试来做，并在手机和桌面浏览器上看一遍。"
 deliverables = ["测试记录", "页面检查记录", "依赖安全检查"]
 
 [[phases]]
 title = "上线与交接"
 duration = "上线日"
-summary = "通过 CI/CD 零停机部署，同时完成 SEO、数据分析、转化追踪配置，并交付完整文档。"
-deliverables = ["正式上线", "文档与运维手册", "培训视频"]
+summary = "用 CI/CD 发布，写上站点地图和统计代码，交接时附一份说明。"
+deliverables = ["正式上线", "交接说明", "怎么修改内容"]
 
 [[phases]]
-title = "运维与增长"
+title = "上线后的维护"
 duration = "长期"
 summary = "上线后免费售后，之后可选月度服务：内容更新、安全维护与定期备份。"
 deliverables = ["免费售后期", "内容与安全更新", "备份记录"]
