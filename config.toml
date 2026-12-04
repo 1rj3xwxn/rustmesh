@@ -2,7 +2,7 @@
 # Page copy lives in data/<lang>/*.toml.
 # Docs: https://www.getzola.org/documentation/getting-started/configuration/
 
-base_url = "https://rustmesh.dev"
+base_url = "https://www.rustmesh.dev"
 title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
 description = "We design and build blazing-fast B2B export websites, online stores and web apps in Rust."
 default_language = "en"

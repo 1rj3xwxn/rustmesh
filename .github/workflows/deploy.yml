@@ -38,7 +38,10 @@ jobs:
         run: zola check --skip-external-links
 
       - name: Build
-        run: zola build --base-url "${{ steps.pages.outputs.base_url }}"
+        # GitHub's configure-pages base_url is http:// for a custom domain, which
+        # makes browsers block the CSS and JS on the HTTPS site. Use the https
+        # address from config.toml instead.
+        run: zola build --base-url "https://www.rustmesh.dev"
 
       - uses: actions/upload-pages-artifact@v3
         with:
