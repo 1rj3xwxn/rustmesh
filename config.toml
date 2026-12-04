@@ -33,7 +33,8 @@ gtm_id = "GTM-T45WHKJR"
 
 # Google Ads / GA4: leave empty to disable the extra gtag.js loader.
 # Tags configured inside the GTM container load through gtm_id above.
-google_ads_id = ""                 # e.g. "AW-123456789"
-conversion_label_whatsapp = ""     # Google Ads > Goals > Conversions
-conversion_label_brief_form = ""
+# Both labels point at the "提交潜在客户表单" conversion action: every way into WhatsApp is one lead.
+google_ads_id = "AW-18613113169"
+conversion_label_whatsapp = "NPINCNS2lMUdENGitqtF"     # Google Ads > Goals > Conversions
+conversion_label_brief_form = "NPINCNS2lMUdENGitqtF"
 ga4_id = ""                        # e.g. "G-XXXXXXXXXX"
