@@ -19,8 +19,8 @@ skip = "Skip to content"
 
 [hero]
 eyebrow = "Rust web development studio"
-title = "A website for overseas buyers,"
-title_accent = "with products, specs and a way to enquire."
+title = "Custom website development."
+title_accent = "Talk to us."
 subtitle = "We build multilingual websites, online stores and web apps for exporters in Rust. Scope and price are written down before work starts, and the code goes to your GitHub."
 primary_cta = "Get a free quote on WhatsApp"
 secondary_cta = "See our work"

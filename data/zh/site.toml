@@ -19,8 +19,8 @@ skip = "跳到正文"
 
 [hero]
 eyebrow = "Rust 网站开发工作室"
-title = "给海外买家看的网站，"
-title_accent = "写上产品、规格和联系方式。"
+title = "网站定制开发，"
+title_accent = "就找我们。"
 subtitle = "我们用 Rust 为出口企业做多语言网站、商城和 Web 应用。范围和价格在开工前写成文字，源码交到您的 GitHub。"
 primary_cta = "WhatsApp 免费咨询"
 secondary_cta = "查看案例"
