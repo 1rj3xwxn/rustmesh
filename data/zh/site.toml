@@ -35,7 +35,7 @@ names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
 
 [stats]
 items = [
-  { value = "中 / EN", label = "两种页面语言" },
+  { value = "多语言", label = "语言写在报价单里" },
   { value = "5", label = "个案例网站可打开" },
   { value = "GitHub", label = "源码交到您的账户" },
   { value = "书面", label = "开工前确认范围和价格" },

@@ -35,7 +35,7 @@ names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
 
 [stats]
 items = [
-  { value = "EN / 中", label = "Two page languages" },
+  { value = "Multi", label = "Languages named in the quote" },
   { value = "5", label = "Live case sites you can open" },
   { value = "GitHub", label = "Code goes to your account" },
   { value = "Written", label = "Scope and price confirmed first" },
