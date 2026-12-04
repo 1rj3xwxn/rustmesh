@@ -1,0 +1,35 @@
+# Zola site configuration: technical, language-independent settings.
+# Page copy lives in data/<lang>/*.toml.
+# Docs: https://www.getzola.org/documentation/getting-started/configuration/
+
+base_url = "https://rustmesh.dev"
+title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
+description = "We design and build blazing-fast B2B export websites, online stores and web apps in Rust."
+default_language = "en"
+
+compile_sass = false
+minify_html = true
+generate_feeds = false
+build_search_index = false
+generate_sitemap = true
+generate_robots_txt = true
+
+[languages.zh]
+title = "RustMesh — 高性能外贸独立站与网站开发"
+description = "专注外贸独立站、跨境电商与 Web 应用开发，采用 Rust 技术打造。"
+generate_feeds = false
+build_search_index = false
+
+[extra]
+brand_name = "RustMesh"
+
+# WhatsApp: digits only for links, formatted for display.
+whatsapp_phone = "8615833078816"
+whatsapp_display = "+86 158 3307 8816"
+email = "hello@rustmesh.dev"
+
+# Google Ads / GA4: leave empty to disable tracking.
+google_ads_id = ""                 # e.g. "AW-123456789"
+conversion_label_whatsapp = ""     # Google Ads > Goals > Conversions
+conversion_label_brief_form = ""
+ga4_id = ""                        # e.g. "G-XXXXXXXXXX"

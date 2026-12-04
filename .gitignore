@@ -1,0 +1,8 @@
+# Zola build output
+public/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

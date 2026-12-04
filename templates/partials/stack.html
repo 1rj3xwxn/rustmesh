@@ -1,0 +1,30 @@
+{#- The Rust web stack, one panel per architectural layer. -#}
+<section class="section section--dark" id="stack">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ stack.heading.eyebrow }}</p>
+      <h2>{{ stack.heading.title }}</h2>
+      <p>{{ stack.heading.intro }}</p>
+    </header>
+
+    <div class="stack">
+      {%- for layer in stack.layers %}
+      <article class="stack__layer" data-reveal>
+        <header>
+          <span class="stack__index">0{{ loop.index }}</span>
+          <h3>{{ layer.name }}</h3>
+          <p>{{ layer.description }}</p>
+        </header>
+        <ul class="stack__tools">
+          {%- for tool in layer.tools %}
+          <li>
+            <strong>{{ tool.name }}</strong>
+            <span>{{ tool.role }}</span>
+          </li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

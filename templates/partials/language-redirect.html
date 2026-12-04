@@ -1,0 +1,70 @@
+{#-
+  Language selection, inlined in <head> so the redirect happens before first paint.
+  Priority: language the visitor chose before (localStorage) > browser languages > current page.
+  Crawlers are never redirected, so every language version stays indexable.
+  Expects `current` (section or page) and `lang` in context.
+-#}
+{%- if current is defined and current.translations | length > 1 %}
+<script>
+  (function () {
+    var STORAGE_KEY = "preferred-language";
+    var currentLang = {{ lang | json_encode() | safe }};
+    var urlsByLang = {
+      {%- for t in current.translations %}
+      {{ t.lang | json_encode() | safe }}: {{ t.permalink | json_encode() | safe }}{% if not loop.last %},{% endif %}
+      {%- endfor %}
+    };
+
+    /**
+     * Reads the saved language; storage can be unavailable (private mode, blocked cookies).
+     * @returns {string|null} Saved language code, or null.
+     */
+    function readSavedLanguage() {
+      try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
+    }
+
+    /**
+     * Persists the visitor's explicit language choice.
+     * @param {string} lang - Language code, e.g. "zh".
+     * @returns {void}
+     */
+    function saveLanguage(lang) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* not persisted */ }
+    }
+
+    /**
+     * Finds the first browser language this site supports ("zh-CN" matches "zh").
+     * @returns {string|null} Supported language code, or null.
+     */
+    function detectBrowserLanguage() {
+      var languages = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < languages.length; i++) {
+        var base = String(languages[i]).toLowerCase().split("-")[0];
+        if (urlsByLang[base]) return base;
+      }
+      return null;
+    }
+
+    /**
+     * Detects search engine, ad and audit crawlers.
+     * @returns {boolean} True when the visitor is a bot.
+     */
+    function isCrawler() {
+      return navigator.webdriver || /bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|headless/i.test(navigator.userAgent);
+    }
+
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest && event.target.closest("[data-lang-switch]");
+      if (link) saveLanguage(link.getAttribute("data-lang-switch"));
+    });
+
+    if (isCrawler()) return;
+
+    var saved = readSavedLanguage();
+    var preferred = urlsByLang[saved] ? saved : detectBrowserLanguage();
+    if (preferred && preferred !== currentLang) {
+      location.replace(urlsByLang[preferred] + location.search + location.hash);
+    }
+  })();
+</script>
+{%- endif %}

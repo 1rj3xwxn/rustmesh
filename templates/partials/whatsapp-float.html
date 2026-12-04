@@ -1,0 +1,10 @@
+{#- Floating WhatsApp button, always visible: the main conversion action. -#}
+<a class="wa-float" data-whatsapp="floating" href="#contact" aria-label="{{ site.whatsapp.float_label }}">
+  <span class="wa-float__label">
+    <strong>{{ site.whatsapp.float_label }}</strong>
+    <small>{{ site.whatsapp.float_note }}</small>
+  </span>
+  <span class="wa-float__icon">
+    <svg class="icon"><use href="{{ icons }}#whatsapp"/></svg>
+  </span>
+</a>

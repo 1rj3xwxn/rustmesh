@@ -1,0 +1,14 @@
+{#- Risk reversal: removes the last objections right after pricing. -#}
+<section class="guarantee" aria-labelledby="guarantee-title">
+  <div class="container guarantee__inner" data-reveal>
+    <h2 id="guarantee-title"><svg class="icon"><use href="{{ icons }}#shield"/></svg>{{ site.guarantee.title }}</h2>
+    <div class="guarantee__items">
+      {%- for item in site.guarantee.items %}
+      <div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

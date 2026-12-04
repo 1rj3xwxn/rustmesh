@@ -1,0 +1,33 @@
+# Clean / hexagonal architecture as a Cargo workspace (English).
+# Layers are listed from the outside (delivery) to the inside (domain core).
+
+[heading]
+eyebrow = "Architecture"
+title = "Clean architecture, so your software stays easy to change."
+intro = "Every full-stack project follows a layered, hexagonal design. Business rules sit at the core with no framework dependencies, and databases, payment providers or UI frameworks can be swapped without a rewrite."
+rule = "Dependencies point inward only"
+tree_caption = "A typical project layout"
+
+[[layers]]
+crate = "web"
+name = "Delivery"
+tech = "Axum handlers · Leptos UI"
+responsibility = "Turns HTTP requests and UI events into use-case calls. No business rules here."
+
+[[layers]]
+crate = "infrastructure"
+name = "Adapters"
+tech = "SQLx · Redis · Stripe · SMTP"
+responsibility = "Implements the ports with real databases and third-party APIs, so any of them can be replaced."
+
+[[layers]]
+crate = "application"
+name = "Use cases"
+tech = "Ports (traits) · Commands · Queries"
+responsibility = "Coordinates business workflows, such as 'submit inquiry' or 'place order', through abstract ports."
+
+[[layers]]
+crate = "domain"
+name = "Domain core"
+tech = "Entities · Value objects · Events"
+responsibility = "Pure business rules in plain Rust, fast to test and rarely changed."

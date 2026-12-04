@@ -1,0 +1,47 @@
+# 作品集：真实客户网站（中文）。
+# `image` 为 static/img/cases/ 下的文件名。
+
+[heading]
+eyebrow = "精选案例"
+title = "为全球买家带来询盘的网站。"
+intro = "以下是我们近期为工厂、出口企业和跨境商家打造的部分网站，全部在线运行，欢迎亲自体验。"
+
+[[items]]
+client = "Injetron"
+industry = "柴油燃油喷射 · B2B 出口"
+url = "https://injetron.com/"
+image = "injetron.jpg"
+summary = "为柴油喷油器供应商打造的工业风品牌官网：中英双语产品目录，WhatsApp 优先的询盘流程，让买家直达销售。"
+highlights = ["中英双语", "产品目录", "WhatsApp 询盘"]
+
+[[items]]
+client = "CK PowerTech"
+industry = "再制造发动机 · 全球出口"
+url = "https://rovertoyoengines.com/"
+image = "ck-powertech.jpg"
+summary = "为向 120 多个国家出口丰田、路虎、奥迪发动机的工厂打造的高转化官网：按发动机型号分类的目录、再制造工艺展示和当天报价引导。"
+highlights = ["12 个发动机系列", "工艺故事化展示", "多渠道联系"]
+
+[[items]]
+client = "河南九州贸易"
+industry = "工程机械与重卡 · 出口"
+url = "https://www.henanjiuzhou.cn/"
+image = "henan-jiuzhou.jpg"
+summary = "为挖掘机、豪沃重卡和挂车出口商打造的大气官网：参数化产品卡片、动态信任数据和“询盘到交付”四步流程。"
+highlights = ["参数化产品卡片", "动态数据展示", "在线客服 + WhatsApp"]
+
+[[items]]
+client = "Boligold 宝力金"
+industry = "食品包装 · 生产厂家"
+url = "https://www.boligold.com/"
+image = "boligold.jpg"
+summary = "简洁的图片驱动型官网，按 PS、PET、PP 材质展示甜品包装，配有应用场景图库和从打样到量产的 OEM 定制流程。"
+highlights = ["按材质分类", "应用场景图库", "OEM 定制流程"]
+
+[[items]]
+client = "云南宸沁商贸"
+industry = "跨境电商"
+url = "https://yncqsmyxgs.com/"
+image = "chenqin.jpg"
+summary = "覆盖服装、鞋靴、包装和机械设备的多品类跨境商城，支持商品搜索、购物车、多币种报价和多语言切换。"
+highlights = ["搜索与购物车", "多币种", "多语言"]

@@ -1,0 +1,32 @@
+# "Why Rust" section: business benefits and a comparison table (English).
+
+[heading]
+eyebrow = "Why Rust"
+title = "The technology behind the fastest, safest websites."
+intro = "Rust is the most admired programming language in Stack Overflow's developer survey nine years running. For your business, that means three things:"
+
+[[benefits]]
+icon = "bolt"
+title = "Faster sites, more inquiries"
+text = "Every extra second of load time costs conversions. Rust sites load almost instantly, even for buyers on slow overseas networks, and Google rewards that with better rankings and cheaper ad clicks."
+
+[[benefits]]
+icon = "shield"
+title = "Secure by design"
+text = "The Rust compiler rules out whole categories of vulnerabilities. No plugin bloat, no surprise hacks, no hijacked websites."
+
+[[benefits]]
+icon = "coins"
+title = "Lower running costs"
+text = "One small Rust server does the work of a fleet. Static sites can be hosted for free, so your budget goes into growth instead of servers."
+
+[comparison]
+caption = "Typical figures for a business website"
+columns = ["Rust (RustMesh)", "WordPress", "Node.js"]
+rows = [
+  { label = "Page load time", values = ["< 1s", "3–6s", "1.5–3s"] },
+  { label = "Security exposure", values = ["Minimal", "Frequent plugin flaws", "Moderate"] },
+  { label = "Requests per small server", values = ["50,000+/s", "~200/s", "~5,000/s"] },
+  { label = "Monthly hosting", values = ["$0–20", "$30–150", "$20–80"] },
+  { label = "Bugs caught before launch", values = ["Most, by the compiler", "Few", "Some"] },
+]

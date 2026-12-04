@@ -1,0 +1,36 @@
+{#- Software engineering lifecycle timeline and quality standards. -#}
+<section class="section section--soft" id="process">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ process.heading.eyebrow }}</p>
+      <h2>{{ process.heading.title }}</h2>
+      <p>{{ process.heading.intro }}</p>
+    </header>
+
+    <ol class="timeline">
+      {%- for phase in process.phases %}
+      <li class="timeline__step" data-reveal>
+        <span class="timeline__index">{{ loop.index }}</span>
+        <div class="timeline__body">
+          <p class="timeline__duration">{{ phase.duration }}</p>
+          <h3>{{ phase.title }}</h3>
+          <p>{{ phase.summary }}</p>
+          <p class="timeline__label">{{ process.heading.deliverables_label }}</p>
+          <ul class="tags tags--subtle">
+            {%- for item in phase.deliverables %}<li>{{ item }}</li>{% endfor %}
+          </ul>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+
+    <div class="standards" data-reveal>
+      <h3>{{ process.heading.standards_title }}</h3>
+      <ul>
+        {%- for standard in process.heading.standards %}
+        <li><svg class="icon"><use href="{{ icons }}#check"/></svg>{{ standard }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>

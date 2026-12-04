@@ -1,0 +1,31 @@
+{#- Pricing plans: three tiers with the middle one highlighted (anchoring effect). -#}
+<section class="section section--soft" id="pricing">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ pricing.heading.eyebrow }}</p>
+      <h2>{{ pricing.heading.title }}</h2>
+      <p>{{ pricing.heading.intro }}</p>
+    </header>
+
+    <div class="plans">
+      {%- for plan in pricing.plans %}
+      <article class="plan{% if plan.featured %} plan--featured{% endif %}" data-reveal>
+        {%- if plan.featured %}<p class="plan__badge">{{ pricing.heading.popular }}</p>{% endif %}
+        <h3>{{ plan.name }}</h3>
+        <p class="plan__audience">{{ plan.audience }}</p>
+        <p class="plan__price"><strong>{{ plan.price }}</strong> <span>{{ plan.price_note }}</span></p>
+        <p class="plan__timeline">{{ plan.timeline }}</p>
+        <ul class="plan__features">
+          {%- for feature in plan.features %}
+          <li><svg class="icon"><use href="{{ icons }}#check"/></svg>{{ feature }}</li>
+          {%- endfor %}
+        </ul>
+        <a class="btn {% if plan.featured %}btn--primary{% else %}btn--outline{% endif %} btn--block"
+           data-whatsapp="pricing-{{ loop.index }}"
+           data-whatsapp-message="{{ site.whatsapp.plan_message | replace(from='{plan}', to=plan.name) }}"
+           href="#contact">{{ pricing.heading.cta }}</a>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

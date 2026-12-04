@@ -1,0 +1,29 @@
+{#- Client reviews. -#}
+<section class="section" id="reviews">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ testimonials.heading.eyebrow }}</p>
+      <h2>{{ testimonials.heading.title }}</h2>
+      <p class="rating">
+        <span class="stars">{% for i in range(end=5) %}<svg class="icon"><use href="{{ icons }}#star"/></svg>{% endfor %}</span>
+        {{ testimonials.heading.rating }}
+      </p>
+    </header>
+
+    <div class="reviews">
+      {%- for review in testimonials.items %}
+      <figure class="review" data-reveal>
+        <span class="stars">{% for i in range(end=5) %}<svg class="icon"><use href="{{ icons }}#star"/></svg>{% endfor %}</span>
+        <blockquote>{{ review.quote }}</blockquote>
+        <figcaption>
+          <span class="review__avatar">{{ review.name | truncate(length=1, end="") }}</span>
+          <span>
+            <strong>{{ review.name }}</strong>
+            <small>{{ review.role }} · {{ review.country }}</small>
+          </span>
+        </figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

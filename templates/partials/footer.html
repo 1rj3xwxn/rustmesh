@@ -1,0 +1,34 @@
+{#- Site footer: brand, contact and legal links. -#}
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="logo logo--light" href="{{ home_url }}">
+        <img src="{{ get_url(path='img/favicon.svg') }}" alt="" width="28" height="28">
+        <span>{{ config.extra.brand_name }}</span>
+      </a>
+      <p>{{ site.footer.tagline }}</p>
+    </div>
+
+    <nav class="site-footer__links" aria-label="Footer">
+      <a href="{{ home_url }}#work">{{ site.nav.work }}</a>
+      <a href="{{ home_url }}#services">{{ site.nav.services }}</a>
+      <a href="{{ home_url }}#pricing">{{ site.nav.pricing }}</a>
+      <a href="{{ home_url }}#faq">{{ site.nav.faq }}</a>
+      <a href="{{ get_url(path='@/privacy.md', lang=lang) }}">{{ site.footer.privacy }}</a>
+    </nav>
+
+    <div class="site-footer__contacts">
+      <a class="site-footer__contact" data-whatsapp="footer" href="#contact">
+        <svg class="icon"><use href="{{ icons }}#whatsapp"/></svg>
+        {{ config.extra.whatsapp_display }}
+      </a>
+      <a class="site-footer__contact site-footer__contact--email" href="mailto:{{ config.extra.email }}">
+        <svg class="icon"><use href="{{ icons }}#mail"/></svg>
+        {{ config.extra.email }}
+      </a>
+    </div>
+  </div>
+  <div class="container site-footer__legal">
+    © <span data-current-year>2026</span> {{ config.extra.brand_name }}. {{ site.footer.rights }}
+  </div>
+</footer>

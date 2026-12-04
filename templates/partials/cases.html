@@ -1,0 +1,36 @@
+{#- Portfolio: real, live client websites with screenshots. -#}
+<section class="section" id="work">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ cases.heading.eyebrow }}</p>
+      <h2>{{ cases.heading.title }}</h2>
+      <p>{{ cases.heading.intro }}</p>
+    </header>
+
+    <div class="cases">
+      {%- for case in cases.items %}
+      <article class="case{% if loop.first %} case--featured{% endif %}" data-reveal>
+        <a class="case__media" href="{{ case.url }}" target="_blank" rel="noopener">
+          <div class="case__browser">
+            <span></span><span></span><span></span>
+            <em>{{ case.url | replace(from="https://", to="") | replace(from="/", to="") }}</em>
+          </div>
+          <img src="{{ get_url(path='img/cases/' ~ case.image) }}" alt="{{ case.client }}" loading="lazy" width="1200" height="750">
+        </a>
+        <div class="case__body">
+          <p class="case__industry">{{ case.industry }}</p>
+          <h3>{{ case.client }}</h3>
+          <p>{{ case.summary }}</p>
+          <ul class="tags">
+            {%- for tag in case.highlights %}<li>{{ tag }}</li>{% endfor %}
+          </ul>
+          <a class="link-arrow" href="{{ case.url }}" target="_blank" rel="noopener">
+            {{ site.cases.visit }}
+            <svg class="icon"><use href="{{ icons }}#external"/></svg>
+          </a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

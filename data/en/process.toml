@@ -1,0 +1,61 @@
+# Software engineering lifecycle and quality gates (English).
+
+[heading]
+eyebrow = "How we work"
+title = "A proven software engineering process, from brief to growth."
+intro = "We follow a standard software development lifecycle with agile sprints. You always know what's happening, what's next and what you'll receive."
+deliverables_label = "Deliverables"
+standards_title = "Engineering standards on every project"
+
+standards = [
+  "cargo fmt + clippy with zero warnings",
+  "Unit, integration and E2E tests in CI",
+  "cargo audit + cargo deny security checks",
+  "OWASP Top 10 review before launch",
+  "Core Web Vitals green, Lighthouse 95+",
+  "WCAG 2.1 AA accessibility",
+  "Code review on every pull request",
+  "Architecture Decision Records (ADRs)",
+]
+
+[[phases]]
+title = "Discovery & requirements"
+duration = "Days 1–2"
+summary = "We clarify your goals, target buyers and success metrics, then turn them into user stories with clear acceptance criteria."
+deliverables = ["Requirements spec", "Sitemap & user stories", "Fixed quote & timeline"]
+
+[[phases]]
+title = "UX / UI design"
+duration = "Days 2–5"
+summary = "We start with wireframes and finish with a clickable Figma prototype. You approve every screen before any code is written."
+deliverables = ["Wireframes", "Figma prototype", "Design system"]
+
+[[phases]]
+title = "Architecture & technical design"
+duration = "Days 4–6"
+summary = "We define the domain model, API contracts and infrastructure, and record every key decision."
+deliverables = ["Domain & data model", "OpenAPI contract", "ADRs"]
+
+[[phases]]
+title = "Agile development"
+duration = "1-week sprints"
+summary = "Git branching with code review on every change, plus a live staging demo at the end of every sprint."
+deliverables = ["Weekly staging demo", "Sprint report", "Code on your GitHub"]
+
+[[phases]]
+title = "Quality assurance"
+duration = "Every sprint"
+summary = "Automated tests, security audits and performance budgets enforced in CI, then cross-browser and real-device testing."
+deliverables = ["Test reports", "Lighthouse audit", "Security scan"]
+
+[[phases]]
+title = "Launch & handover"
+duration = "Launch day"
+summary = "Zero-downtime deployment via CI/CD, with SEO setup, analytics, conversion tracking and full documentation."
+deliverables = ["Production launch", "Docs & runbook", "Training video"]
+
+[[phases]]
+title = "Maintenance & growth"
+duration = "Ongoing"
+summary = "Free support after launch, then optional care plans for updates, analytics reviews and conversion improvements."
+deliverables = ["Free support period", "Monthly report", "Growth roadmap"]

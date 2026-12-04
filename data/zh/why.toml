@@ -1,0 +1,32 @@
+# "为什么选择 Rust" 区块：商业价值与对比表（中文）。
+
+[heading]
+eyebrow = "为什么选择 Rust"
+title = "全球最快、最安全网站背后的技术。"
+intro = "Rust 已连续九年在 Stack Overflow 开发者调查中被评为“最受喜爱的编程语言”。对您的生意来说，这意味着三件事："
+
+[[benefits]]
+icon = "bolt"
+title = "网站更快，询盘更多"
+text = "加载每慢 1 秒都会流失客户。Rust 网站即使在海外慢速网络下也能秒开，Google 会以更好的排名和更低的广告点击成本来回报。"
+
+[[benefits]]
+icon = "shield"
+title = "天生安全"
+text = "Rust 编译器从根本上杜绝了整类安全漏洞。没有臃肿插件，没有被黑风险，网站不会被挂马或劫持。"
+
+[[benefits]]
+icon = "coins"
+title = "运维成本更低"
+text = "一台小型 Rust 服务器能顶一整组普通服务器。静态网站甚至可以免费托管，预算花在增长上，而不是服务器上。"
+
+[comparison]
+caption = "企业网站的典型数据对比"
+columns = ["Rust（RustMesh）", "WordPress", "Node.js"]
+rows = [
+  { label = "页面加载时间", values = ["< 1 秒", "3–6 秒", "1.5–3 秒"] },
+  { label = "安全风险", values = ["极低", "插件漏洞频发", "中等"] },
+  { label = "小型服务器每秒请求数", values = ["50,000+", "约 200", "约 5,000"] },
+  { label = "每月托管费用", values = ["¥0–150", "¥200–1,000", "¥150–600"] },
+  { label = "上线前发现 Bug", values = ["大多由编译器拦截", "很少", "部分"] },
+]

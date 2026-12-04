@@ -1,0 +1,44 @@
+# Client reviews (English).
+# SAMPLE CONTENT: replace with real reviews collected from your clients before running ads.
+# Fabricated reviews violate Google Ads misrepresentation policy and consumer protection laws.
+
+[heading]
+eyebrow = "Client reviews"
+title = "Trusted by manufacturers and exporters."
+rating = "4.9 out of 5 average rating"
+
+[[items]]
+quote = "Our old site looked outdated and buyers didn't trust it. The new one loads instantly, and WhatsApp inquiries from the Middle East and Africa doubled in two months."
+name = "Export Manager"
+role = "Auto parts manufacturer"
+country = "China"
+
+[[items]]
+quote = "They showed us a working demo every week and launched two days early. Clear process, no excuses."
+name = "Sales Director"
+role = "Heavy machinery exporter"
+country = "China"
+
+[[items]]
+quote = "Ordering from this supplier became so much easier. I find the engine code, see the specs and get a quote on WhatsApp the same day."
+name = "Workshop Owner"
+role = "Repeat buyer"
+country = "UAE"
+
+[[items]]
+quote = "The bilingual setup is perfect. Our team updates products in Chinese and English ourselves, and overseas clients say the site looks like a big international brand."
+name = "Founder"
+role = "Packaging manufacturer"
+country = "China"
+
+[[items]]
+quote = "Fast replies on WhatsApp, even with the time difference. It honestly felt like working with an in-house team."
+name = "Managing Director"
+role = "Industrial distributor"
+country = "Germany"
+
+[[items]]
+quote = "Transparent pricing, clean code and excellent handover docs. Our own developer took over without any trouble."
+name = "Operations Lead"
+role = "Cross-border e-commerce"
+country = "Singapore"

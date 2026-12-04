@@ -1,0 +1,11 @@
+{#- Trust strip: well-known companies that run Rust in production (industry facts, not clients). -#}
+<section class="trust" aria-label="{{ site.trust.label }}">
+  <div class="container trust__inner">
+    <p class="trust__label">{{ site.trust.label }}</p>
+    <ul class="trust__names">
+      {%- for name in site.trust.names %}
+      <li>{{ name }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+# 整洁架构 / 六边形架构，以 Cargo workspace 组织（中文）。
+# 由外（交付层）到内（领域核心）排列。
+
+[heading]
+eyebrow = "软件架构"
+title = "整洁架构，让软件始终易于修改。"
+intro = "每个全栈项目都采用分层的六边形架构：业务规则位于核心，不依赖任何框架；数据库、支付渠道、前端框架都可以替换，无需重写。"
+rule = "依赖只能由外向内"
+tree_caption = "典型项目结构"
+
+[[layers]]
+crate = "web"
+name = "交付层"
+tech = "Axum 路由 · Leptos 界面"
+responsibility = "把 HTTP 请求和界面事件转换为用例调用，不包含任何业务规则。"
+
+[[layers]]
+crate = "infrastructure"
+name = "适配器层"
+tech = "SQLx · Redis · Stripe · SMTP"
+responsibility = "用真实数据库和第三方 API 实现端口接口，任何一项都可随时替换。"
+
+[[layers]]
+crate = "application"
+name = "用例层"
+tech = "端口（trait）· 命令 · 查询"
+responsibility = "通过抽象端口编排业务流程，例如“提交询盘”“下单”。"
+
+[[layers]]
+crate = "domain"
+name = "领域核心"
+tech = "实体 · 值对象 · 领域事件"
+responsibility = "纯 Rust 编写的业务规则，测试快、极少变动。"

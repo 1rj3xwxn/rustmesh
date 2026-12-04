@@ -1,0 +1,33 @@
+{#- Sticky site header: logo, section navigation, language switch, primary CTA. -#}
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="{{ home_url }}" aria-label="{{ config.extra.brand_name }}">
+      <img src="{{ get_url(path='img/favicon.svg') }}" alt="" width="32" height="32">
+      <span>{{ config.extra.brand_name }}</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="{{ home_url }}#work">{{ site.nav.work }}</a>
+      <a href="{{ home_url }}#services">{{ site.nav.services }}</a>
+      <a href="{{ home_url }}#stack">{{ site.nav.stack }}</a>
+      <a href="{{ home_url }}#process">{{ site.nav.process }}</a>
+      <a href="{{ home_url }}#pricing">{{ site.nav.pricing }}</a>
+      <a href="{{ home_url }}#reviews">{{ site.nav.reviews }}</a>
+      <a href="{{ home_url }}#faq">{{ site.nav.faq }}</a>
+    </nav>
+
+    <div class="site-header__actions">
+      {%- if current is defined %}
+      {%- for t in current.translations %}
+      {%- if t.lang != lang %}
+      <a class="lang-switch" href="{{ t.permalink }}" hreflang="{{ t.lang }}" lang="{{ t.lang }}" data-lang-switch="{{ t.lang }}">{{ site.nav.language_switch }}</a>
+      {%- endif %}
+      {%- endfor %}
+      {%- endif %}
+      <a class="btn btn--primary btn--sm" data-whatsapp="header" href="#contact">{{ site.nav.cta }}</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="{{ site.nav.menu }}">
+        <svg class="icon"><use href="{{ icons }}#menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

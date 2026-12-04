@@ -1,0 +1,76 @@
+{#- Final call to action: direct WhatsApp chat or a short project brief. -#}
+<section class="section section--dark contact" id="contact">
+  <div class="container contact__inner">
+    <div class="contact__copy" data-reveal>
+      <p class="eyebrow">{{ site.contact.eyebrow }}</p>
+      <h2>{{ site.contact.title }}</h2>
+      <p>{{ site.contact.subtitle }}</p>
+
+      <a class="btn btn--whatsapp btn--lg" data-whatsapp="contact" href="#contact">
+        <svg class="icon"><use href="{{ icons }}#whatsapp"/></svg>
+        {{ site.contact.whatsapp_cta }}
+      </a>
+      <ul class="channels">
+        <li>
+          <a class="channels__item" data-whatsapp="contact-number" href="#contact">
+            <span class="channels__icon channels__icon--whatsapp"><svg class="icon"><use href="{{ icons }}#whatsapp"/></svg></span>
+            <span>
+              <strong>{{ config.extra.whatsapp_display }}</strong>
+              <small><span class="status-dot"></span>{{ site.contact.whatsapp_note }}</small>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="channels__item" href="mailto:{{ config.extra.email }}">
+            <span class="channels__icon"><svg class="icon"><use href="{{ icons }}#mail"/></svg></span>
+            <span>
+              <strong>{{ config.extra.email }}</strong>
+              <small>{{ site.contact.email_note }}</small>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <form class="brief" id="brief-form" data-reveal novalidate>
+      <h3>{{ site.contact.form_title }}</h3>
+
+      <div class="brief__row">
+        <label class="field">
+          <span>{{ site.contact.name }}</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="field">
+          <span>{{ site.contact.email }}</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+      </div>
+
+      <div class="brief__row">
+        <label class="field">
+          <span>{{ site.contact.project_type }}</span>
+          <select name="projectType" required>
+            {%- for option in site.contact.project_types %}<option>{{ option }}</option>{% endfor %}
+          </select>
+        </label>
+        <label class="field">
+          <span>{{ site.contact.budget }}</span>
+          <select name="budget" required>
+            {%- for option in site.contact.budgets %}<option>{{ option }}</option>{% endfor %}
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>{{ site.contact.details }}</span>
+        <textarea name="details" rows="4" placeholder="{{ site.contact.details_placeholder }}"></textarea>
+      </label>
+
+      <button class="btn btn--primary btn--block btn--lg" type="submit">
+        <svg class="icon"><use href="{{ icons }}#whatsapp"/></svg>
+        {{ site.contact.submit }}
+      </button>
+      <p class="brief__note">{{ site.contact.privacy_note }}</p>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+{#- Home page: a landing page ordered by the AIDA funnel (attention, interest, desire, action). -#}
+{% extends "base.html" %}
+
+{% block head_extra %}
+  {%- set faq = load_data(path="data/" ~ lang ~ "/faq.toml") %}
+  {% include "partials/structured-data.html" %}
+{% endblock %}
+
+{% block content %}
+  {%- set data_dir = "data/" ~ lang ~ "/" %}
+  {%- set site = load_data(path=data_dir ~ "site.toml") %}
+
+  {#- Attention #}
+  {% include "partials/hero.html" %}
+  {% include "partials/trust.html" %}
+
+  {#- Interest: proof first, then what we offer and why it works #}
+  {%- set cases = load_data(path=data_dir ~ "cases.toml") %}
+  {% include "partials/cases.html" %}
+  {%- set services = load_data(path=data_dir ~ "services.toml") %}
+  {% include "partials/services.html" %}
+  {%- set why = load_data(path=data_dir ~ "why.toml") %}
+  {% include "partials/why.html" %}
+  {%- set stack = load_data(path=data_dir ~ "stack.toml") %}
+  {% include "partials/stack.html" %}
+  {%- set architecture = load_data(path=data_dir ~ "architecture.toml") %}
+  {% include "partials/architecture.html" %}
+  {%- set process = load_data(path=data_dir ~ "process.toml") %}
+  {% include "partials/process.html" %}
+
+  {#- Desire #}
+  {%- set testimonials = load_data(path=data_dir ~ "testimonials.toml") %}
+  {% include "partials/testimonials.html" %}
+  {%- set pricing = load_data(path=data_dir ~ "pricing.toml") %}
+  {% include "partials/pricing.html" %}
+  {% include "partials/guarantee.html" %}
+  {%- set faq = load_data(path=data_dir ~ "faq.toml") %}
+  {% include "partials/faq.html" %}
+
+  {#- Action #}
+  {% include "partials/contact.html" %}
+{% endblock %}

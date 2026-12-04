@@ -1,0 +1,39 @@
+# 常见问题（中文）。每个回答都在化解一个常见顾虑。
+
+[heading]
+eyebrow = "常见问题"
+title = "有疑问？这里有答案。"
+more = "还有其他问题？"
+more_cta = "WhatsApp 咨询我们"
+
+[[items]]
+question = "为什么用 Rust 做网站，而不是 WordPress？"
+answer = "速度、安全、低成本。Rust 网站加载更快，能提升 Google 排名和广告质量得分；没有 WordPress 那种插件漏洞，不怕被黑；托管费用只是零头。这也是 AWS、Cloudflare、Discord、微软都在使用 Rust 的原因。"
+
+[[items]]
+question = "做企业官网用 Rust 会不会大材小用？"
+answer = "不会。官网和外贸站我们使用 Zola（Rust 编写的静态网站生成器），网站简单、几乎无法被攻破、秒开，还能免费托管。全栈 Rust 只用在真正需要的项目上。"
+
+[[items]]
+question = "我可以自己更新产品和内容吗？"
+answer = "可以。中英文的文字、图片、产品和博客都能自己修改，无需写代码。我们还会为您的团队录制简短的培训视频。"
+
+[[items]]
+question = "代码和网站归谁所有？"
+answer = "100% 归您所有。代码存放在您自己的 GitHub 账户中，域名注册在您的名下，绝不绑定。"
+
+[[items]]
+question = "如何付款？"
+answer = "开工付 50% 定金，上线付 50% 尾款；大型项目按里程碑分期。支持支付宝、微信、对公转账、PayPal 和 Wise。"
+
+[[items]]
+question = "网站能在 Google 上排名吗？能配合 Google Ads 吗？"
+answer = "能。每个网站都内置技术 SEO（规范 URL、站点地图、结构化数据、多语言 hreflang），并配置好 Google Analytics 4 和 Google Ads 转化追踪。"
+
+[[items]]
+question = "如果对设计不满意怎么办？"
+answer = "开发前您会先确认可交互原型，设计阶段不限修改次数。如果首轮设计后仍无法达成一致，定金全额退还。"
+
+[[items]]
+question = "上线之后呢？"
+answer = "所有套餐都包含 14–90 天免费售后。之后可以选择月度运维服务，也可以凭完整文档由您自己的团队接手。"

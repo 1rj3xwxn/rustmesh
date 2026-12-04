@@ -1,0 +1,36 @@
+# Services section (English).
+
+[heading]
+eyebrow = "Services"
+title = "Everything you need to sell online, built to last."
+intro = "From a one-week landing page to a full SaaS platform, every project gets the same senior engineering."
+
+[[items]]
+icon = "globe"
+title = "B2B export websites"
+summary = "Multilingual sites for manufacturers and exporters, with product catalogs, spec sheets and WhatsApp-first inquiry flows that turn overseas visitors into buyers."
+
+[[items]]
+icon = "bolt"
+title = "High-converting landing pages"
+summary = "Static pages generated with Zola, built for Google Ads: sub-second load times, clear offers and conversion tracking from day one."
+
+[[items]]
+icon = "cart"
+title = "E-commerce stores"
+summary = "Online stores with a Rust API, multi-currency checkout via Stripe and PayPal, and pages that stay fast during traffic spikes."
+
+[[items]]
+icon = "layers"
+title = "Web apps and portals"
+summary = "Customer portals, dashboards and booking systems built with Leptos and Axum, with type safety from the database to the browser."
+
+[[items]]
+icon = "refresh"
+title = "Redesign and migration"
+summary = "Move slow WordPress, PHP or Node sites to Rust step by step, cutting load times and server bills without a risky big-bang rewrite."
+
+[[items]]
+icon = "wrench"
+title = "Care and growth plans"
+summary = "Monthly security audits, uptime monitoring, backups, SEO and conversion improvements after launch."

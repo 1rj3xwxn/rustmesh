@@ -1,0 +1,96 @@
+# 页面框架与短区块（中文）。
+
+[meta]
+title = "RustMesh — 高性能外贸独立站与网站开发 | Rust 技术打造"
+description = "专注外贸独立站、跨境电商与 Web 应用开发，采用 Rust 技术打造：秒开速度、极高安全性、超低运维成本。固定报价，最快 7 天上线，免费售后。WhatsApp 免费咨询。"
+
+[nav]
+services = "服务"
+work = "案例"
+stack = "Rust 技术栈"
+process = "开发流程"
+pricing = "价格"
+reviews = "客户评价"
+faq = "常见问题"
+cta = "免费获取报价"
+language_switch = "EN"
+menu = "菜单"
+skip = "跳到正文"
+
+[hero]
+eyebrow = "Rust 网站开发工作室"
+title = "网站，让海外买家"
+title_accent = "主动找上门。"
+subtitle = "我们用 Rust 打造高转化的外贸独立站、跨境商城和 Web 应用：页面秒开、几乎无法被攻破、托管成本极低，让每一次广告点击都更值钱。"
+primary_cta = "WhatsApp 免费咨询"
+secondary_cta = "查看案例"
+proof = ["1 小时内回复", "固定报价，无隐形收费", "源码 100% 归您所有"]
+metric_speed = "平均加载时间"
+metric_score = "Lighthouse 评分"
+code_caption = "您的网站后端，生产级 Rust 代码"
+
+[trust]
+label = "这些公司都在核心系统中使用 Rust"
+names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
+
+[stats]
+items = [
+  { value = "150+", label = "已上线网站" },
+  { value = "30+", label = "覆盖国家" },
+  { value = "7 天", label = "最快上线" },
+  { value = "4.9/5", label = "客户评分" },
+]
+
+[cases]
+visit = "访问网站"
+
+[guarantee]
+title = "零风险承诺"
+items = [
+  { title = "先确认设计，再开发", text = "可交互原型经您确认后，我们才开始写代码。" },
+  { title = "不满意全额退款", text = "首轮设计后如不满意，定金全额退还。" },
+  { title = "上线后免费售后", text = "根据套餐提供 14–90 天免费修复与小改动。" },
+]
+
+[contact]
+eyebrow = "开始您的项目"
+title = "告诉我们您的需求，24 小时内给出固定报价。"
+subtitle = "填写下方需求表，或直接在 WhatsApp 上联系我们。回复您的是资深开发工程师，不是销售。"
+whatsapp_cta = "WhatsApp 联系我们"
+whatsapp_note = "通常 1 小时内回复"
+email_note = "适合发送详细需求和附件"
+form_title = "项目需求"
+name = "您的称呼"
+email = "邮箱"
+project_type = "项目类型"
+project_types = ["外贸独立站 / B2B 官网", "跨境电商商城", "Web 应用 / SaaS", "网站改版或迁移", "还不确定"]
+budget = "预算"
+budgets = ["¥3,000 以下", "¥3,000 – ¥8,000", "¥8,000 – ¥20,000", "¥20,000 以上"]
+details = "项目详情（选填）"
+details_placeholder = "所在行业、目标市场、参考网站、期望上线时间……"
+submit = "通过 WhatsApp 发送需求"
+privacy_note = "我们不会泄露您的信息。需求会在 WhatsApp 中打开，方便我们直接回复您。"
+
+[brief]
+greeting = "您好 RustMesh！这是我的项目需求："
+name = "称呼"
+email = "邮箱"
+project_type = "项目类型"
+budget = "预算"
+details = "详情"
+
+[whatsapp]
+default_message = "您好 RustMesh！我想做一个网站，想咨询一下。"
+plan_message = "您好 RustMesh！我对「{plan}」套餐感兴趣，想咨询一下。"
+float_label = "在线咨询"
+float_note = "快速回复"
+
+[footer]
+tagline = "用 Rust 打造的高性能网站与 Web 应用。"
+privacy = "隐私政策"
+rights = "保留所有权利。"
+
+[not_found]
+title = "页面不存在"
+text = "您访问的页面不存在或已被移动。"
+back = "返回首页"

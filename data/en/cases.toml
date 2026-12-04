@@ -1,0 +1,47 @@
+# Portfolio: real client websites (English).
+# `image` is a file in static/img/cases/.
+
+[heading]
+eyebrow = "Selected work"
+title = "Websites that bring in buyers from around the world."
+intro = "A few recent projects for manufacturers, exporters and online stores. Every one is live, so click through and try it yourself."
+
+[[items]]
+client = "Injetron"
+industry = "Diesel fuel injection · B2B export"
+url = "https://injetron.com/"
+image = "injetron.jpg"
+summary = "A dark, industrial brand site for a diesel injector supplier, with a bilingual product catalog and a WhatsApp-first inquiry flow that connects buyers straight to sales."
+highlights = ["English / 中文", "Product catalog", "WhatsApp leads"]
+
+[[items]]
+client = "CK PowerTech"
+industry = "Remanufactured engines · Global export"
+url = "https://rovertoyoengines.com/"
+image = "ck-powertech.jpg"
+summary = "A conversion-focused site for a factory shipping Toyota, Land Rover and Audi engines to 120+ countries, with an engine-code catalog, a remanufacturing story and same-day quote CTAs."
+highlights = ["12 engine families", "Process storytelling", "Multi-channel contact"]
+
+[[items]]
+client = "Henan Jiuzhou Trading"
+industry = "Heavy machinery & trucks · Export"
+url = "https://www.henanjiuzhou.cn/"
+image = "henan-jiuzhou.jpg"
+summary = "A bold site for an exporter of excavators, HOWO trucks and trailers, with spec-driven product cards, animated trust stats and a four-step inquiry-to-delivery journey."
+highlights = ["Spec product cards", "Animated stats", "Live chat + WhatsApp"]
+
+[[items]]
+client = "Boligold"
+industry = "Food packaging · Manufacturer"
+url = "https://www.boligold.com/"
+image = "boligold.jpg"
+summary = "A clean, image-led site that presents PS, PET and PP dessert packaging by material, with an application gallery and an OEM customization flow from sample to mass production."
+highlights = ["Material catalog", "Application gallery", "OEM custom flow"]
+
+[[items]]
+client = "Yunnan Chenqin Trading"
+industry = "Cross-border e-commerce"
+url = "https://yncqsmyxgs.com/"
+image = "chenqin.jpg"
+summary = "A multi-category online store for apparel, footwear, packaging and machinery, with product search, shopping cart, multi-currency pricing and language switching."
+highlights = ["Search & cart", "Multi-currency", "Multi-language"]

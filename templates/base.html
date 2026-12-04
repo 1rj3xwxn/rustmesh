@@ -1,0 +1,96 @@
+{#- Base layout shared by every page: <head>, header, footer, floating WhatsApp button. -#}
+{%- set lang = lang | default(value=config.default_language) -%}
+{%- set site = load_data(path="data/" ~ lang ~ "/site.toml") -%}
+{%- if lang == config.default_language -%}
+  {%- set home_url = get_url(path="/") -%}
+{%- else -%}
+  {%- set home_url = get_url(path="/" ~ lang ~ "/") -%}
+{%- endif -%}
+{%- set icons = get_url(path="img/icons.svg") -%}
+{#- One title/description per page, shared by <title>, meta description and social tags. -#}
+{%- if page is defined -%}
+  {%- set meta_title = page.title ~ " · " ~ config.extra.brand_name -%}
+  {%- set meta_description = page.description | default(value=site.meta.description) -%}
+{%- elif section is defined -%}
+  {%- set meta_title = site.meta.title -%}
+  {%- set meta_description = site.meta.description -%}
+{%- else -%}
+  {%- set meta_title = site.not_found.title ~ " · " ~ config.extra.brand_name -%}
+  {%- set meta_description = site.not_found.text -%}
+  {%- set is_not_found = true -%}
+{%- endif -%}
+<!doctype html>
+<html lang="{% if lang == 'zh' %}zh-CN{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ meta_title }}</title>
+  <meta name="description" content="{{ meta_description }}">
+  <meta name="theme-color" content="#14110F">
+  {%- if is_not_found is defined %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+
+  {%- if section is defined %}{% set current = section %}{% elif page is defined %}{% set current = page %}{% endif %}
+  {% include "partials/language-redirect.html" %}
+  {%- if current is defined %}
+  <link rel="canonical" href="{{ current.permalink }}">
+  {%- for t in current.translations %}
+  <link rel="alternate" hreflang="{% if t.lang == 'zh' %}zh-CN{% else %}{{ t.lang }}{% endif %}" href="{{ t.permalink }}">
+  {%- if t.lang == config.default_language %}
+  <link rel="alternate" hreflang="x-default" href="{{ t.permalink }}">
+  {%- endif %}
+  {%- endfor %}
+  <meta property="og:url" content="{{ current.permalink }}">
+  {%- endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.extra.brand_name }}">
+  <meta property="og:locale" content="{% if lang == 'zh' %}zh_CN{% else %}en_US{% endif %}">
+  <meta property="og:locale:alternate" content="{% if lang == 'zh' %}en_US{% else %}zh_CN{% endif %}">
+  <meta property="og:title" content="{{ meta_title }}">
+  <meta property="og:description" content="{{ meta_description }}">
+  <meta property="og:image" content="{{ get_url(path='img/og-image.jpg') }}">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="{{ get_url(path='img/favicon.svg') }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {#- Loaded non-blocking: Google Fonts is unreachable in some regions (e.g. mainland China). #}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="{{ get_url(path='css/main.css', cachebust=true) }}">
+  <script>document.documentElement.classList.add("js");</script>
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ site.nav.skip }}</a>
+
+  {% include "partials/header.html" %}
+
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "partials/footer.html" %}
+  {% include "partials/whatsapp-float.html" %}
+
+  <script id="site-config" type="application/json">
+    {
+      "brandName": {{ config.extra.brand_name | json_encode() | safe }},
+      "whatsapp": {
+        "phone": {{ config.extra.whatsapp_phone | json_encode() | safe }},
+        "defaultMessage": {{ site.whatsapp.default_message | json_encode() | safe }}
+      },
+      "briefLabels": {{ site.brief | json_encode() | safe }},
+      "tracking": {
+        "googleAdsId": {{ config.extra.google_ads_id | json_encode() | safe }},
+        "ga4Id": {{ config.extra.ga4_id | json_encode() | safe }},
+        "conversionLabels": {
+          "whatsappClick": {{ config.extra.conversion_label_whatsapp | json_encode() | safe }},
+          "leadFormSubmit": {{ config.extra.conversion_label_brief_form | json_encode() | safe }}
+        }
+      }
+    }
+  </script>
+  <script type="module" src="{{ get_url(path='js/main.js', cachebust=true) }}"></script>
+</body>
+</html>

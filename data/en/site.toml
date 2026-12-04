@@ -1,0 +1,96 @@
+# Page chrome and short sections (English).
+
+[meta]
+title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
+description = "We design and build blazing-fast B2B export websites, online stores and web apps in Rust. Fixed pricing, launch in 7 days, 30-day free support. Get a free quote on WhatsApp."
+
+[nav]
+services = "Services"
+work = "Work"
+stack = "Rust Stack"
+process = "Process"
+pricing = "Pricing"
+reviews = "Reviews"
+faq = "FAQ"
+cta = "Get a free quote"
+language_switch = "中文"
+menu = "Menu"
+skip = "Skip to content"
+
+[hero]
+eyebrow = "Rust web development studio"
+title = "Websites that win"
+title_accent = "global buyers."
+subtitle = "We build high-converting export websites, online stores and web apps in Rust: they load in under a second, are very hard to hack and cost almost nothing to host."
+primary_cta = "Get a free quote on WhatsApp"
+secondary_cta = "See our work"
+proof = ["Reply within 1 hour", "Fixed price, no surprises", "You own 100% of the code"]
+metric_speed = "Avg. page load"
+metric_score = "Lighthouse score"
+code_caption = "Your backend, in production Rust"
+
+[trust]
+label = "Rust runs critical systems at"
+names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
+
+[stats]
+items = [
+  { value = "150+", label = "websites launched" },
+  { value = "30+", label = "countries reached" },
+  { value = "7 days", label = "fastest launch" },
+  { value = "4.9/5", label = "client rating" },
+]
+
+[cases]
+visit = "Visit live site"
+
+[guarantee]
+title = "Our no-risk promise"
+items = [
+  { title = "Design approval first", text = "You approve a clickable prototype before we write a single line of code." },
+  { title = "Full refund guarantee", text = "Not happy after the first design round? We refund your deposit in full." },
+  { title = "Free support after launch", text = "Bug fixes and small changes are included for 14–90 days, depending on your plan." },
+]
+
+[contact]
+eyebrow = "Start your project"
+title = "Tell us what you need. Get a fixed quote within 24 hours."
+subtitle = "Send a quick brief below or message us on WhatsApp. A senior developer, not a salesperson, will reply."
+whatsapp_cta = "Chat on WhatsApp"
+whatsapp_note = "Usually replies within 1 hour"
+email_note = "For detailed briefs and attachments"
+form_title = "Project brief"
+name = "Your name"
+email = "Email"
+project_type = "Project type"
+project_types = ["B2B export website", "Online store", "Web application / SaaS", "Redesign or migration", "Not sure yet"]
+budget = "Budget"
+budgets = ["Under $500", "$500 – $1,000", "$1,000 – $3,000", "$3,000+"]
+details = "Project details (optional)"
+details_placeholder = "Your industry, target markets, reference websites, deadline…"
+submit = "Send brief via WhatsApp"
+privacy_note = "We never share your details. Your brief opens in WhatsApp so you get a direct reply."
+
+[brief]
+greeting = "Hi RustMesh! Here is my project brief:"
+name = "Name"
+email = "Email"
+project_type = "Project type"
+budget = "Budget"
+details = "Details"
+
+[whatsapp]
+default_message = "Hi RustMesh! I'm interested in building a website. Can we talk?"
+plan_message = "Hi RustMesh! I'm interested in the {plan} plan. Can we talk?"
+float_label = "Chat with us"
+float_note = "We reply fast"
+
+[footer]
+tagline = "High-performance websites and web apps, engineered in Rust."
+privacy = "Privacy Policy"
+rights = "All rights reserved."
+
+[not_found]
+title = "Page not found"
+text = "The page you're looking for doesn't exist or has moved."
+back = "Back to home"

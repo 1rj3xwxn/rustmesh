@@ -1,0 +1,20 @@
+{#- Services grid. -#}
+<section class="section section--soft" id="services">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ services.heading.eyebrow }}</p>
+      <h2>{{ services.heading.title }}</h2>
+      <p>{{ services.heading.intro }}</p>
+    </header>
+
+    <div class="grid grid--3">
+      {%- for service in services.items %}
+      <article class="card" data-reveal>
+        <span class="card__icon"><svg class="icon"><use href="{{ icons }}#{{ service.icon }}"/></svg></span>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.summary }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

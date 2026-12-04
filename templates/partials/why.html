@@ -1,0 +1,44 @@
+{#- Why Rust: business benefits plus a comparison table against common alternatives. -#}
+<section class="section" id="why">
+  <div class="container">
+    <header class="section-heading" data-reveal>
+      <p class="eyebrow">{{ why.heading.eyebrow }}</p>
+      <h2>{{ why.heading.title }}</h2>
+      <p>{{ why.heading.intro }}</p>
+    </header>
+
+    <div class="grid grid--3">
+      {%- for benefit in why.benefits %}
+      <article class="benefit" data-reveal>
+        <span class="benefit__icon"><svg class="icon"><use href="{{ icons }}#{{ benefit.icon }}"/></svg></span>
+        <h3>{{ benefit.title }}</h3>
+        <p>{{ benefit.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+
+    <div class="table-wrap" data-reveal>
+      <table class="compare">
+        <caption>{{ why.comparison.caption }}</caption>
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            {%- for column in why.comparison.columns %}
+            <th scope="col"{% if loop.first %} class="compare__ours"{% endif %}>{{ column }}</th>
+            {%- endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {%- for row in why.comparison.rows %}
+          <tr>
+            <th scope="row">{{ row.label }}</th>
+            {%- for value in row.values %}
+            <td{% if loop.first %} class="compare__ours"{% endif %}>{{ value }}</td>
+            {%- endfor %}
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+{#- Not-found page, served by GitHub Pages for unknown URLs (noindex is set in base.html). -#}
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section not-found">
+  <div class="container container--narrow">
+    <p class="not-found__code">404</p>
+    <h1>{{ site.not_found.title }}</h1>
+    <p>{{ site.not_found.text }}</p>
+    <a class="btn btn--primary btn--lg" href="{{ home_url }}">{{ site.not_found.back }}</a>
+  </div>
+</section>
+{% endblock %}

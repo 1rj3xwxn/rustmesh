@@ -1,0 +1,58 @@
+# 价格套餐（中文）。`featured = true` 为推荐套餐。
+
+[heading]
+eyebrow = "价格"
+title = "大厂品质，工作室价格。"
+intro = "固定价格，无隐形收费；免费托管，没有每月服务器费。每个项目开工前都会提供书面报价。"
+popular = "最受欢迎"
+cta = "立即咨询"
+
+[[plans]]
+name = "入门版"
+price = "¥1,999"
+price_note = "一次性"
+audience = "适合需要快速获客官网的中小企业。"
+timeline = "7–10 天上线"
+featured = false
+features = [
+  "最多 6 个页面，Zola 静态网站",
+  "定制设计，移动端优先",
+  "Lighthouse 95+ 与站内 SEO",
+  "WhatsApp、询盘表单与数据分析",
+  "免费配置托管",
+  "14 天免费售后",
+]
+
+[[plans]]
+name = "增长版"
+price = "¥5,999"
+price_note = "一次性"
+audience = "适合需要双语官网与后台管理的外贸企业。"
+timeline = "3–4 周上线"
+featured = true
+features = [
+  "包含入门版全部内容",
+  "最多 20 个页面，中英双语",
+  "产品目录与管理后台",
+  "Leptos + Axum 全栈开发",
+  "博客、结构化数据与 Google Ads 追踪",
+  "CI/CD 与自动化测试",
+  "30 天免费售后",
+]
+
+[[plans]]
+name = "平台版"
+price = "¥16,800 起"
+price_note = "固定报价"
+audience = "适合跨境商城、SaaS 与定制 Web 应用。"
+timeline = "6–12 周"
+featured = false
+features = [
+  "包含增长版全部内容",
+  "整洁架构 Cargo workspace",
+  "电商、支付与会员系统",
+  "REST / GraphQL API 与 WebSocket",
+  "压力测试与安全审计",
+  "监控、日志与告警",
+  "90 天免费售后",
+]

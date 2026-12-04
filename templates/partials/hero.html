@@ -1,0 +1,71 @@
+{#- Hero: value proposition, primary CTA and a visual proof of Rust engineering. -#}
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>{{ site.hero.eyebrow }}</p>
+      <h1 class="hero__title">{{ site.hero.title }} <span class="text-accent">{{ site.hero.title_accent }}</span></h1>
+      <p class="hero__subtitle">{{ site.hero.subtitle }}</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" data-whatsapp="hero" href="#contact">
+          <svg class="icon"><use href="{{ icons }}#whatsapp"/></svg>
+          {{ site.hero.primary_cta }}
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#work">
+          {{ site.hero.secondary_cta }}
+          <svg class="icon"><use href="{{ icons }}#arrow-right"/></svg>
+        </a>
+      </div>
+
+      <ul class="hero__proof">
+        {%- for point in site.hero.proof %}
+        <li><svg class="icon"><use href="{{ icons }}#check"/></svg>{{ point }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <figure class="code-window">
+        <div class="code-window__bar">
+          <span></span><span></span><span></span>
+          <em>src/main.rs</em>
+        </div>
+{% raw %}<pre class="code-window__body"><code><span class="c">// High-performance web server with Axum + Tokio</span>
+<span class="k">use</span> axum::{routing::{get, post}, Router};
+
+<span class="m">#[tokio::main]</span>
+<span class="k">async fn</span> <span class="f">main</span>() -&gt; anyhow::Result&lt;()&gt; {
+    <span class="k">let</span> app = Router::<span class="f">new</span>()
+        .<span class="f">route</span>(<span class="s">"/"</span>, <span class="f">get</span>(home))
+        .<span class="f">route</span>(<span class="s">"/inquiry"</span>, <span class="f">post</span>(send_inquiry))
+        .<span class="f">layer</span>(TraceLayer::<span class="f">new_for_http</span>());
+
+    <span class="k">let</span> listener = TcpListener::<span class="f">bind</span>(<span class="s">"0.0.0.0:3000"</span>).<span class="k">await</span>?;
+    axum::<span class="f">serve</span>(listener, app).<span class="k">await</span>?;
+    <span class="t">Ok</span>(())
+}</code></pre>{% endraw %}
+        <figcaption>{{ site.hero.code_caption }}</figcaption>
+      </figure>
+
+      <div class="metric-chip metric-chip--speed">
+        <strong>0.6s</strong>
+        <span>{{ site.hero.metric_speed }}</span>
+      </div>
+      <div class="metric-chip metric-chip--score">
+        <strong>100</strong>
+        <span>{{ site.hero.metric_score }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <dl class="stats">
+      {%- for stat in site.stats.items %}
+      <div class="stats__item">
+        <dt>{{ stat.label }}</dt>
+        <dd>{{ stat.value }}</dd>
+      </div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>

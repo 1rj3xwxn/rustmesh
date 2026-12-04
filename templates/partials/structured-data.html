@@ -1,0 +1,32 @@
+{#- JSON-LD for Google rich results: the business itself and the FAQ. Expects `faq` in context. -#}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "name": {{ config.extra.brand_name | json_encode() | safe }},
+      "description": {{ site.meta.description | json_encode() | safe }},
+      "url": {{ current.permalink | json_encode() | safe }},
+      "image": {{ get_url(path="img/og-image.jpg") | json_encode() | safe }},
+      "inLanguage": {{ lang | json_encode() | safe }},
+      "telephone": {{ config.extra.whatsapp_display | json_encode() | safe }},
+      "email": {{ config.extra.email | json_encode() | safe }},
+      "areaServed": "Worldwide",
+      "priceRange": "$$"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for item in faq.items %}
+        {
+          "@type": "Question",
+          "name": {{ item.question | json_encode() | safe }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | json_encode() | safe }} }
+        }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>

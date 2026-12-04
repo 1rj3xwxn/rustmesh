@@ -1,0 +1,38 @@
+{#- Clean architecture: layered diagram and a typical Cargo workspace layout. -#}
+<section class="section" id="architecture">
+  <div class="container architecture">
+    <div class="architecture__copy" data-reveal>
+      <p class="eyebrow">{{ architecture.heading.eyebrow }}</p>
+      <h2>{{ architecture.heading.title }}</h2>
+      <p>{{ architecture.heading.intro }}</p>
+
+      <figure class="tree">
+        <figcaption>{{ architecture.heading.tree_caption }}</figcaption>
+{% raw %}<pre><code>my-project/
+├── Cargo.toml            <span class="c"># workspace</span>
+├── crates/
+│   ├── domain/           <span class="c"># entities, business rules</span>
+│   ├── application/      <span class="c"># use cases, ports (traits)</span>
+│   ├── infrastructure/   <span class="c"># SQLx, Stripe, email adapters</span>
+│   └── web/              <span class="c"># Axum + Leptos delivery</span>
+├── migrations/           <span class="c"># versioned SQL schema</span>
+├── tests/                <span class="c"># integration &amp; E2E</span>
+└── .github/workflows/    <span class="c"># CI: fmt, clippy, test, audit</span></code></pre>{% endraw %}
+      </figure>
+    </div>
+
+    <div class="layers" data-reveal>
+      {%- for layer in architecture.layers %}
+      <div class="layers__ring layers__ring--{{ loop.index }}">
+        <div class="layers__label">
+          <code>{{ layer.crate }}</code>
+          <strong>{{ layer.name }}</strong>
+          <span class="layers__tech">{{ layer.tech }}</span>
+          <p>{{ layer.responsibility }}</p>
+        </div>
+      </div>
+      {%- endfor %}
+      <p class="layers__rule"><svg class="icon"><use href="{{ icons }}#arrow-right"/></svg>{{ architecture.heading.rule }}</p>
+    </div>
+  </div>
+</section>
