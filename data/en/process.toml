@@ -57,5 +57,5 @@ deliverables = ["Production launch", "Docs & runbook", "Training video"]
 [[phases]]
 title = "Maintenance & growth"
 duration = "Ongoing"
-summary = "Free support after launch, then optional care plans for updates, analytics reviews and conversion improvements."
-deliverables = ["Free support period", "Monthly report", "Growth roadmap"]
+summary = "Free support after launch, then optional monthly care for content updates, security maintenance and regular backups."
+deliverables = ["Free support period", "Content and security updates", "Backup log"]

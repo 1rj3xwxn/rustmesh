@@ -33,4 +33,4 @@ summary = "将缓慢的 WordPress、PHP 或 Node 网站逐步迁移到 Rust，�
 [[items]]
 icon = "wrench"
 title = "运维与增长服务"
-summary = "上线后的月度安全审计、可用性监控、备份、SEO 与转化率优化。"
+summary = "上线后的月度安全检查、可用性监控、内容更新与定期备份。"
