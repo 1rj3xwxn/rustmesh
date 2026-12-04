@@ -12,8 +12,8 @@ summary = "Multilingual sites for manufacturers and exporters, with product cata
 
 [[items]]
 icon = "bolt"
-title = "High-converting landing pages"
-summary = "Static pages generated with Zola, built for Google Ads: sub-second load times, clear offers and conversion tracking from day one."
+title = "Landing pages for ads"
+summary = "Static pages generated with Zola, suitable for Google Ads: small page files, a clear offer, and conversion tracking connected."
 
 [[items]]
 icon = "cart"

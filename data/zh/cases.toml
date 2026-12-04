@@ -3,7 +3,7 @@
 
 [heading]
 eyebrow = "精选案例"
-title = "为全球买家带来询盘的网站。"
+title = "可以打开查看的网站。"
 intro = "以下是我们近期为工厂、出口企业和跨境商家打造的部分网站，全部在线运行，欢迎亲自体验。"
 
 [[items]]
@@ -19,7 +19,7 @@ client = "CK PowerTech"
 industry = "再制造发动机 · 全球出口"
 url = "https://rovertoyoengines.com/"
 image = "ck-powertech.jpg"
-summary = "为向 120 多个国家出口丰田、路虎、奥迪发动机的工厂打造的高转化官网：按发动机型号分类的目录、再制造工艺展示和当天报价引导。"
+summary = "为出口丰田、路虎、奥迪发动机的工厂做的官网：按发动机型号分类的目录、再制造工艺展示和报价引导。"
 highlights = ["12 个发动机系列", "工艺故事化展示", "多渠道联系"]
 
 [[items]]

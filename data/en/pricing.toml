@@ -17,7 +17,7 @@ featured = false
 features = [
   "Up to 6 pages, Zola static site",
   "Custom design, mobile-first",
-  "Lighthouse 95+ and on-page SEO",
+  "Lighthouse check and on-page SEO before launch",
   "WhatsApp, inquiry form and analytics",
   "Free hosting setup",
   "14 days of free support",

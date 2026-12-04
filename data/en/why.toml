@@ -2,31 +2,31 @@
 
 [heading]
 eyebrow = "Why Rust"
-title = "The technology behind the fastest, safest websites."
-intro = "Rust is the most admired programming language in Stack Overflow's developer survey nine years running. For your business, that means three things:"
+title = "What changes when the site is built with Rust."
+intro = "In Stack Overflow's developer survey, developers have admired Rust for years. For a project, that means three things:"
 
 [[benefits]]
 icon = "bolt"
-title = "Faster sites, more inquiries"
-text = "Every extra second of load time costs conversions. Rust sites load almost instantly, even for buyers on slow overseas networks, and Google rewards that with better rankings and cheaper ad clicks."
+title = "Pages can stay light"
+text = "Static pages are small files, which helps on slow networks. The actual load time depends on the page and the visitor's connection."
 
 [[benefits]]
 icon = "shield"
-title = "Secure by design"
-text = "The Rust compiler rules out whole categories of vulnerabilities. No plugin bloat, no surprise hacks, no hijacked websites."
+title = "Fewer places to watch"
+text = "A static site has no database and no plugin dashboard."
 
 [[benefits]]
 icon = "coins"
-title = "Lower running costs"
-text = "One small Rust server does the work of a fleet. Static sites can be hosted for free, so your budget goes into growth instead of servers."
+title = "Hosting can stay simple"
+text = "Static sites can use free static hosting. When a server is needed, its size follows the traffic."
 
 [comparison]
-caption = "Typical figures for a business website"
+caption = "How the options differ"
 columns = ["Rust (RustMesh)", "WordPress", "Node.js"]
 rows = [
-  { label = "Page load time", values = ["< 1s", "3–6s", "1.5–3s"] },
-  { label = "Security exposure", values = ["Minimal", "Frequent plugin flaws", "Moderate"] },
-  { label = "Requests per small server", values = ["50,000+/s", "~200/s", "~5,000/s"] },
-  { label = "Monthly hosting", values = ["$0–20", "$30–150", "$20–80"] },
-  { label = "Bugs caught before launch", values = ["Most, by the compiler", "Few", "Some"] },
+  { label = "What the site is", values = ["Mostly static pages", "App plus plugins", "A running service"] },
+  { label = "Admin area", values = ["Can omit a database admin", "Usually a plugin dashboard", "Usually custom APIs"] },
+  { label = "Hosting", values = ["Static hosting is enough", "Needs PHP hosting", "Needs a server"] },
+  { label = "Day-to-day upkeep", values = ["Mostly content edits", "Plugins and themes need updates", "Dependencies and the system need updates"] },
+  { label = "Checks before launch", values = ["Compiler and page checks", "Plugin issues often show up later", "Test coverage depends on the project"] },
 ]

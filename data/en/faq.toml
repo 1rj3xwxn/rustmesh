@@ -12,7 +12,7 @@ answer = "Speed, security and low running costs. Rust sites load faster, which i
 
 [[items]]
 question = "Isn't Rust overkill for a company website?"
-answer = "Not with the right tools. For marketing and export sites we use Zola, a Rust static site generator. You get a simple, very hard-to-hack site that loads in under a second and can be hosted for free. We save full-stack Rust for projects that really need it."
+answer = "Not with the right tools. For marketing and export sites we use Zola, a Rust static site generator. The pages are static files, with no plugin dashboard, and they can sit on static hosting. We save full-stack Rust for projects that really need it."
 
 [[items]]
 question = "Can I update products and content myself?"

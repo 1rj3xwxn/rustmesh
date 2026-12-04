@@ -4,7 +4,7 @@
 
 base_url = "https://www.rustmesh.dev"
 title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
-description = "We design and build blazing-fast B2B export websites, online stores and web apps in Rust."
+description = "Bilingual websites, online stores and web apps for exporters, built with Rust."
 default_language = "en"
 
 compile_sass = false
@@ -16,7 +16,7 @@ generate_robots_txt = true
 
 [languages.zh]
 title = "RustMesh — 高性能外贸独立站与网站开发"
-description = "专注外贸独立站、跨境电商与 Web 应用开发，采用 Rust 技术打造。"
+description = "为出口企业做中英双语网站、商城和 Web 应用。"
 generate_feeds = false
 build_search_index = false
 

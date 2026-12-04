@@ -12,7 +12,7 @@ standards = [
   "Unit, integration and E2E tests in CI",
   "cargo audit + cargo deny security checks",
   "OWASP Top 10 review before launch",
-  "Core Web Vitals green, Lighthouse 95+",
+  "Core Web Vitals and Lighthouse checked before launch",
   "WCAG 2.1 AA accessibility",
   "Code review on every pull request",
   "Architecture Decision Records (ADRs)",
@@ -46,7 +46,7 @@ deliverables = ["Weekly staging demo", "Sprint report", "Code on your GitHub"]
 title = "Quality assurance"
 duration = "Every sprint"
 summary = "Automated tests, security audits and performance budgets enforced in CI, then cross-browser and real-device testing."
-deliverables = ["Test reports", "Lighthouse audit", "Security scan"]
+deliverables = ["Test notes", "Page check notes", "Dependency security check"]
 
 [[phases]]
 title = "Launch & handover"

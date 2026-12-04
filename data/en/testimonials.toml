@@ -1,44 +1,22 @@
-# Client reviews (English).
-# SAMPLE CONTENT: replace with real reviews collected from your clients before running ads.
-# Fabricated reviews violate Google Ads misrepresentation policy and consumer protection laws.
+# Facts a visitor can check (English). No ratings and no customer quotes.
 
 [heading]
-eyebrow = "Client reviews"
-title = "Trusted by manufacturers and exporters."
-rating = "4.9 out of 5 average rating"
+eyebrow = "What you can check"
+title = "Things you can verify yourself."
+intro = "This page shows no ratings and no customer quotes. These four points are part of every project."
 
 [[items]]
-quote = "Our old site looked outdated and buyers didn't trust it. The new one loads instantly, and WhatsApp inquiries from the Middle East and Africa doubled in two months."
-name = "Export Manager"
-role = "Auto parts manufacturer"
-country = "China"
+title = "The case sites open"
+text = "Each case links to a site that is online now. You can visit it."
 
 [[items]]
-quote = "They showed us a working demo every week and launched two days early. Clear process, no excuses."
-name = "Sales Director"
-role = "Heavy machinery exporter"
-country = "China"
+title = "Scope and price come first"
+text = "Before development starts, the pages, price and schedule are confirmed in writing."
 
 [[items]]
-quote = "Ordering from this supplier became so much easier. I find the engine code, see the specs and get a quote on WhatsApp the same day."
-name = "Workshop Owner"
-role = "Repeat buyer"
-country = "UAE"
+title = "The code is in your GitHub"
+text = "The repository sits in your account, and the domain is registered in your name."
 
 [[items]]
-quote = "The bilingual setup is perfect. Our team updates products in Chinese and English ourselves, and overseas clients say the site looks like a big international brand."
-name = "Founder"
-role = "Packaging manufacturer"
-country = "China"
-
-[[items]]
-quote = "Fast replies on WhatsApp, even with the time difference. It honestly felt like working with an in-house team."
-name = "Managing Director"
-role = "Industrial distributor"
-country = "Germany"
-
-[[items]]
-quote = "Transparent pricing, clean code and excellent handover docs. Our own developer took over without any trouble."
-name = "Operations Lead"
-role = "Cross-border e-commerce"
-country = "Singapore"
+title = "Delivery matches what was confirmed"
+text = "You receive the pages and features that were confirmed. Inquiry volume, rankings and conversion rate are not part of the promise."

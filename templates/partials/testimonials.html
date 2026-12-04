@@ -1,28 +1,18 @@
-{#- Client reviews. -#}
-<section class="section" id="reviews">
+{#- Facts a visitor can verify. No star ratings and no customer quotes. -#}
+<section class="section" id="checks">
   <div class="container">
     <header class="section-heading" data-reveal>
       <p class="eyebrow">{{ testimonials.heading.eyebrow }}</p>
       <h2>{{ testimonials.heading.title }}</h2>
-      <p class="rating">
-        <span class="stars">{% for i in range(end=5) %}<svg class="icon"><use href="{{ icons }}#star"/></svg>{% endfor %}</span>
-        {{ testimonials.heading.rating }}
-      </p>
+      <p>{{ testimonials.heading.intro }}</p>
     </header>
 
     <div class="reviews">
-      {%- for review in testimonials.items %}
-      <figure class="review" data-reveal>
-        <span class="stars">{% for i in range(end=5) %}<svg class="icon"><use href="{{ icons }}#star"/></svg>{% endfor %}</span>
-        <blockquote>{{ review.quote }}</blockquote>
-        <figcaption>
-          <span class="review__avatar">{{ review.name | truncate(length=1, end="") }}</span>
-          <span>
-            <strong>{{ review.name }}</strong>
-            <small>{{ review.role }} · {{ review.country }}</small>
-          </span>
-        </figcaption>
-      </figure>
+      {%- for item in testimonials.items %}
+      <article class="review" data-reveal>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
       {%- endfor %}
     </div>
   </div>

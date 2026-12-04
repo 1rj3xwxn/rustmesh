@@ -12,8 +12,8 @@ summary = "为工厂和出口企业打造多语言官网：产品目录、参数
 
 [[items]]
 icon = "bolt"
-title = "高转化广告落地页"
-summary = "基于 Zola 生成的静态页面，专为 Google Ads 优化：秒开速度、清晰卖点，从第一天起就有转化追踪。"
+title = "广告落地页"
+summary = "基于 Zola 生成的静态页面，适合投放 Google Ads：页面文件小，卖点写清楚，并接上转化追踪。"
 
 [[items]]
 icon = "cart"

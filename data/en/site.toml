@@ -2,7 +2,7 @@
 
 [meta]
 title = "RustMesh — High-Performance Websites for Exporters & Global Brands"
-description = "We design and build blazing-fast B2B export websites, online stores and web apps in Rust. Fixed pricing, launch in 7 days, 30-day free support. Get a free quote on WhatsApp."
+description = "Bilingual websites, online stores and web apps for exporters, built with Rust. Scope and price are confirmed in writing before work starts, and the code goes to your GitHub."
 
 [nav]
 services = "Services"
@@ -10,7 +10,7 @@ work = "Work"
 stack = "Rust Stack"
 process = "Process"
 pricing = "Pricing"
-reviews = "Reviews"
+reviews = "What you can check"
 faq = "FAQ"
 cta = "Get a free quote"
 language_switch = "中文"
@@ -21,13 +21,13 @@ skip = "Skip to content"
 eyebrow = "Rust web development studio"
 title = "Websites that win"
 title_accent = "global buyers."
-subtitle = "We build high-converting export websites, online stores and web apps in Rust: they load in under a second, are very hard to hack and cost almost nothing to host."
+subtitle = "We build bilingual websites, online stores and web apps for exporters in Rust. Scope and price are written down before work starts, and the code goes to your GitHub."
 primary_cta = "Get a free quote on WhatsApp"
 secondary_cta = "See our work"
 proof = ["Reply within 1 hour", "Fixed price, no surprises", "You own 100% of the code"]
 metric_speed = "Avg. page load"
 metric_score = "Lighthouse score"
-code_caption = "Your backend, in production Rust"
+code_caption = "Example code, showing the stack we use"
 
 [trust]
 label = "Rust runs critical systems at"
@@ -35,17 +35,17 @@ names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
 
 [stats]
 items = [
-  { value = "150+", label = "websites launched" },
-  { value = "30+", label = "countries reached" },
-  { value = "7 days", label = "fastest launch" },
-  { value = "4.9/5", label = "client rating" },
+  { value = "EN / 中", label = "Two page languages" },
+  { value = "5", label = "Live case sites you can open" },
+  { value = "GitHub", label = "Code goes to your account" },
+  { value = "Written", label = "Scope and price confirmed first" },
 ]
 
 [cases]
 visit = "Visit live site"
 
 [guarantee]
-title = "Our no-risk promise"
+title = "How we work together"
 items = [
   { title = "Design approval first", text = "You approve a clickable prototype before we write a single line of code." },
   { title = "Full refund guarantee", text = "Not happy after the first design round? We refund your deposit in full." },

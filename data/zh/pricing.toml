@@ -17,7 +17,7 @@ featured = false
 features = [
   "最多 6 个页面，Zola 静态网站",
   "定制设计，移动端优先",
-  "Lighthouse 95+ 与站内 SEO",
+  "上线前做 Lighthouse 检查和站内 SEO",
   "WhatsApp、询盘表单与数据分析",
   "免费配置托管",
   "14 天免费售后",

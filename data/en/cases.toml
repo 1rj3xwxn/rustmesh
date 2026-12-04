@@ -3,7 +3,7 @@
 
 [heading]
 eyebrow = "Selected work"
-title = "Websites that bring in buyers from around the world."
+title = "Sites you can open and look through."
 intro = "A few recent projects for manufacturers, exporters and online stores. Every one is live, so click through and try it yourself."
 
 [[items]]
@@ -19,7 +19,7 @@ client = "CK PowerTech"
 industry = "Remanufactured engines · Global export"
 url = "https://rovertoyoengines.com/"
 image = "ck-powertech.jpg"
-summary = "A conversion-focused site for a factory shipping Toyota, Land Rover and Audi engines to 120+ countries, with an engine-code catalog, a remanufacturing story and same-day quote CTAs."
+summary = "A site for a factory that ships Toyota, Land Rover and Audi engines, with an engine-code catalog, a remanufacturing story and quote links."
 highlights = ["12 engine families", "Process storytelling", "Multi-channel contact"]
 
 [[items]]

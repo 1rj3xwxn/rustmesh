@@ -2,7 +2,7 @@
 
 [meta]
 title = "RustMesh — 高性能外贸独立站与网站开发 | Rust 技术打造"
-description = "专注外贸独立站、跨境电商与 Web 应用开发，采用 Rust 技术打造：秒开速度、极高安全性、超低运维成本。固定报价，最快 7 天上线，免费售后。WhatsApp 免费咨询。"
+description = "为出口企业做中英双语网站、商城和 Web 应用。开工前书面确认范围和价格，源码交到您的 GitHub。"
 
 [nav]
 services = "服务"
@@ -10,7 +10,7 @@ work = "案例"
 stack = "Rust 技术栈"
 process = "开发流程"
 pricing = "价格"
-reviews = "客户评价"
+reviews = "交付核对"
 faq = "常见问题"
 cta = "免费获取报价"
 language_switch = "EN"
@@ -21,13 +21,13 @@ skip = "跳到正文"
 eyebrow = "Rust 网站开发工作室"
 title = "网站，让海外买家"
 title_accent = "主动找上门。"
-subtitle = "我们用 Rust 打造高转化的外贸独立站、跨境商城和 Web 应用：页面秒开、几乎无法被攻破、托管成本极低，让每一次广告点击都更值钱。"
+subtitle = "我们用 Rust 为出口企业做中英双语网站、商城和 Web 应用。范围和价格在开工前写成文字，源码交到您的 GitHub。"
 primary_cta = "WhatsApp 免费咨询"
 secondary_cta = "查看案例"
 proof = ["1 小时内回复", "固定报价，无隐形收费", "源码 100% 归您所有"]
 metric_speed = "平均加载时间"
 metric_score = "Lighthouse 评分"
-code_caption = "您的网站后端，生产级 Rust 代码"
+code_caption = "示例代码，用来说明技术选型"
 
 [trust]
 label = "这些公司都在核心系统中使用 Rust"
@@ -35,17 +35,17 @@ names = ["AWS", "Cloudflare", "Discord", "Dropbox", "Microsoft", "Figma"]
 
 [stats]
 items = [
-  { value = "150+", label = "已上线网站" },
-  { value = "30+", label = "覆盖国家" },
-  { value = "7 天", label = "最快上线" },
-  { value = "4.9/5", label = "客户评分" },
+  { value = "中 / EN", label = "两种页面语言" },
+  { value = "5", label = "个案例网站可打开" },
+  { value = "GitHub", label = "源码交到您的账户" },
+  { value = "书面", label = "开工前确认范围和价格" },
 ]
 
 [cases]
 visit = "访问网站"
 
 [guarantee]
-title = "零风险承诺"
+title = "合作方式"
 items = [
   { title = "先确认设计，再开发", text = "可交互原型经您确认后，我们才开始写代码。" },
   { title = "不满意全额退款", text = "首轮设计后如不满意，定金全额退还。" },

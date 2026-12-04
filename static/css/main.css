@@ -1136,17 +1136,28 @@ pre {
 }
 
 .reviews {
-  columns: 3;
-  column-gap: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
 }
 
 .review {
-  break-inside: avoid;
-  margin: 0 0 24px;
+  margin: 0;
   padding: 28px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: #fff;
+}
+
+.review h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.review p {
+  margin: 0;
+  line-height: 1.7;
+  color: var(--ink-soft);
 }
 
 .review blockquote {
@@ -1835,7 +1846,7 @@ pre {
   }
 
   .reviews {
-    columns: 2;
+    grid-template-columns: 1fr 1fr;
   }
 
   .plan--featured,
@@ -1906,7 +1917,7 @@ pre {
   }
 
   .reviews {
-    columns: 1;
+    grid-template-columns: 1fr;
   }
 
   .stack__tools li {
