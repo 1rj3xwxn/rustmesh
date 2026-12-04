@@ -29,7 +29,7 @@ whatsapp_display = "+86 158 3307 8816"
 email = "hello@rustmesh.dev"
 
 # Google Tag Manager container. Empty disables the snippet.
-gtm_id = "GTM-PR5DNRKX"
+gtm_id = "GTM-T45WHKJR"
 
 # Google Ads / GA4: leave empty to disable the extra gtag.js loader.
 # Tags configured inside the GTM container load through gtm_id above.
