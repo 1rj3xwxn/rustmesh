@@ -24,6 +24,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include "partials/google-tag-manager.html" %}
   <title>{{ meta_title }}</title>
   <meta name="description" content="{{ meta_description }}">
   <meta name="theme-color" content="#14110F">
@@ -62,6 +63,7 @@
   {% block head_extra %}{% endblock %}
 </head>
 <body>
+  {% include "partials/google-tag-manager-noscript.html" %}
   <a class="skip-link" href="#main">{{ site.nav.skip }}</a>
 
   {% include "partials/header.html" %}

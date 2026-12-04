@@ -9,7 +9,7 @@ This policy explains what information RustMesh ("we", "us") collects when you vi
 ## Information we collect
 
 - **Information you send us.** When you message us on WhatsApp or submit the project brief form, we receive the details you choose to share, such as your name, email, company and project requirements. The brief form does not store data on this website; it opens a WhatsApp chat with your message.
-- **Usage data.** We use Google Analytics and Google Ads conversion tracking to understand how visitors use the site and to measure our advertising. These services may set cookies and collect data such as your IP address, browser type, pages visited and referring website.
+- **Usage data.** We load Google Analytics and Google Ads conversion tracking through Google Tag Manager to understand how visitors use the site and to measure our advertising. These services may set cookies and collect data such as your IP address, browser type, pages visited and referring website.
 
 ## How we use information
 

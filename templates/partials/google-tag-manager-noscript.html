@@ -1,0 +1,4 @@
+{#- Google Tag Manager fallback for browsers with JavaScript disabled. -#}
+{%- if config.extra.gtm_id %}
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ config.extra.gtm_id }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+{%- endif %}

@@ -28,7 +28,11 @@ whatsapp_phone = "8615833078816"
 whatsapp_display = "+86 158 3307 8816"
 email = "hello@rustmesh.dev"
 
-# Google Ads / GA4: leave empty to disable tracking.
+# Google Tag Manager container. Empty disables the snippet.
+gtm_id = "GTM-PR5DNRKX"
+
+# Google Ads / GA4: leave empty to disable the extra gtag.js loader.
+# Tags configured inside the GTM container load through gtm_id above.
 google_ads_id = ""                 # e.g. "AW-123456789"
 conversion_label_whatsapp = ""     # Google Ads > Goals > Conversions
 conversion_label_brief_form = ""
