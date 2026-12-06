@@ -1,6 +1,17 @@
 {#- Base layout shared by every page: <head>, header, footer, floating WhatsApp button. -#}
 {%- set lang = lang | default(value=config.default_language) -%}
 {%- set site = load_data(path="data/" ~ lang ~ "/site.toml") -%}
+{%- set lang_meta = load_data(path="data/languages.toml") -%}
+{%- set html_lang = lang -%}
+{%- set text_dir = "ltr" -%}
+{%- set og_locale = lang -%}
+{%- for item in lang_meta.items -%}
+  {%- if item.code == lang -%}
+    {%- set_global html_lang = item.html_lang -%}
+    {%- set_global text_dir = item.dir -%}
+    {%- set_global og_locale = item.locale -%}
+  {%- endif -%}
+{%- endfor -%}
 {%- if lang == config.default_language -%}
   {%- set home_url = get_url(path="/") -%}
 {%- else -%}
@@ -20,34 +31,47 @@
   {%- set is_not_found = true -%}
 {%- endif -%}
 <!doctype html>
-<html lang="{% if lang == 'zh' %}zh-CN{% else %}en{% endif %}">
+<html lang="{{ html_lang }}" dir="{{ text_dir }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if is_not_found is defined %}
+  <meta name="robots" content="noindex">
+  {#- Unknown URLs are served as this page. Leave for the homepage before paint. The homepage then applies the saved language, or the browser language. -#}
+  <script>location.replace({{ home_url | json_encode() | safe }});</script>
+  <meta http-equiv="refresh" content="0; url={{ home_url }}">
+  {%- endif %}
   {% include "partials/google-tag-manager.html" %}
   <title>{{ meta_title }}</title>
   <meta name="description" content="{{ meta_description }}">
   <meta name="theme-color" content="#14110F">
-  {%- if is_not_found is defined %}
-  <meta name="robots" content="noindex">
-  {%- endif %}
 
   {%- if section is defined %}{% set current = section %}{% elif page is defined %}{% set current = page %}{% endif %}
   {% include "partials/language-redirect.html" %}
   {%- if current is defined %}
   <link rel="canonical" href="{{ current.permalink }}">
+  <link rel="alternate" hreflang="{{ html_lang }}" href="{{ current.permalink }}">
+  {%- if lang == config.default_language %}
+  <link rel="alternate" hreflang="x-default" href="{{ current.permalink }}">
+  {%- endif %}
   {%- for t in current.translations %}
-  <link rel="alternate" hreflang="{% if t.lang == 'zh' %}zh-CN{% else %}{{ t.lang }}{% endif %}" href="{{ t.permalink }}">
+  {%- if t.lang != lang %}
+  <link rel="alternate" hreflang="{% for item in lang_meta.items %}{% if item.code == t.lang %}{{ item.html_lang }}{% endif %}{% endfor %}" href="{{ t.permalink }}">
   {%- if t.lang == config.default_language %}
   <link rel="alternate" hreflang="x-default" href="{{ t.permalink }}">
+  {%- endif %}
   {%- endif %}
   {%- endfor %}
   <meta property="og:url" content="{{ current.permalink }}">
   {%- endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.extra.brand_name }}">
-  <meta property="og:locale" content="{% if lang == 'zh' %}zh_CN{% else %}en_US{% endif %}">
-  <meta property="og:locale:alternate" content="{% if lang == 'zh' %}en_US{% else %}zh_CN{% endif %}">
+  <meta property="og:locale" content="{{ og_locale }}">
+  {%- for item in lang_meta.items %}
+  {%- if item.code != lang %}
+  <meta property="og:locale:alternate" content="{{ item.locale }}">
+  {%- endif %}
+  {%- endfor %}
   <meta property="og:title" content="{{ meta_title }}">
   <meta property="og:description" content="{{ meta_description }}">
   <meta property="og:image" content="{{ get_url(path='img/og-image.jpg') }}">
@@ -57,7 +81,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   {#- Loaded non-blocking: Google Fonts is unreachable in some regions (e.g. mainland China). #}
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="{{ get_url(path='css/main.css', cachebust=true) }}">
   <script>document.documentElement.classList.add("js");</script>
   {% block head_extra %}{% endblock %}

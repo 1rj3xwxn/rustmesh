@@ -1,0 +1,46 @@
+# Công trình: website khách hàng thật (tiếng Việt).
+
+[heading]
+eyebrow = "Công trình đã chọn"
+title = "Những website bạn có thể mở và xem."
+intro = "Một vài dự án gần đây cho nhà sản xuất, nhà xuất khẩu và cửa hàng. Tất cả đang chạy, hãy bấm vào và tự xem."
+
+[[items]]
+client = "Injetron"
+industry = "Kim phun dầu diesel · Xuất khẩu B2B"
+url = "https://injetron.com/"
+image = "injetron.jpg"
+summary = "Website công nghiệp cho nhà cung cấp kim phun diesel, có danh mục sản phẩm song ngữ và liên kết hỏi hàng WhatsApp cạnh sản phẩm."
+highlights = ["English / 中文", "Danh mục sản phẩm", "Khách từ WhatsApp"]
+
+[[items]]
+client = "CK PowerTech"
+industry = "Động cơ tái sản xuất · Xuất khẩu toàn cầu"
+url = "https://rovertoyoengines.com/"
+image = "ck-powertech.jpg"
+summary = "Website cho nhà máy giao động cơ Toyota, Land Rover và Audi, với danh mục mã động cơ, câu chuyện tái sản xuất và liên kết báo giá."
+highlights = ["12 dòng động cơ", "Kể quy trình", "Nhiều kênh liên hệ"]
+
+[[items]]
+client = "Henan Jiuzhou Trading"
+industry = "Máy hạng nặng và xe tải · Xuất khẩu"
+url = "https://www.henanjiuzhou.cn/"
+image = "henan-jiuzhou.jpg"
+summary = "Website cho nhà xuất khẩu máy xúc, xe HOWO và rơ-moóc, với thẻ sản phẩm theo thông số, số liệu tin cậy và hành trình bốn bước từ hỏi hàng đến giao hàng."
+highlights = ["Thẻ thông số", "Số liệu động", "Chat và WhatsApp"]
+
+[[items]]
+client = "Boligold"
+industry = "Bao bì thực phẩm · Nhà sản xuất"
+url = "https://www.boligold.com/"
+image = "boligold.jpg"
+summary = "Website dẫn bằng hình ảnh, trình bày bao bì tráng miệng PS, PET và PP theo chất liệu, có thư viện ứng dụng và quy trình OEM từ mẫu đến sản xuất hàng loạt."
+highlights = ["Danh mục chất liệu", "Thư viện ứng dụng", "Quy trình OEM"]
+
+[[items]]
+client = "Yunnan Chenqin Trading"
+industry = "Thương mại điện tử xuyên biên giới"
+url = "https://yncqsmyxgs.com/"
+image = "chenqin.jpg"
+summary = "Cửa hàng nhiều ngành cho quần áo, giày, bao bì và máy móc, có tìm sản phẩm, giỏ hàng, giá đa tiền tệ và chuyển ngôn ngữ."
+highlights = ["Tìm kiếm và giỏ hàng", "Đa tiền tệ", "Đa ngôn ngữ"]

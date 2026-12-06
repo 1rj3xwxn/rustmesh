@@ -1,0 +1,32 @@
+# Vì sao dùng Rust (tiếng Việt).
+
+[heading]
+eyebrow = "Vì sao Rust"
+title = "Điều thay đổi khi website được xây bằng Rust."
+intro = "Trong khảo sát nhà phát triển của Stack Overflow, Rust được đánh giá cao nhiều năm. Với một dự án, điều đó có nghĩa ba việc:"
+
+[[benefits]]
+icon = "bolt"
+title = "Trang có thể giữ nhẹ"
+text = "Trang tĩnh là tệp nhỏ, hữu ích trên mạng chậm. Thời gian tải thực tế phụ thuộc vào trang và đường truyền của người xem."
+
+[[benefits]]
+icon = "shield"
+title = "Ít chỗ phải trông"
+text = "Website tĩnh không có cơ sở dữ liệu và không có bảng điều khiển plugin."
+
+[[benefits]]
+icon = "coins"
+title = "Lưu trữ có thể giữ đơn giản"
+text = "Website tĩnh có thể dùng hosting tĩnh miễn phí. Khi cần máy chủ, kích thước theo lưu lượng."
+
+[comparison]
+caption = "Các lựa chọn khác nhau thế nào"
+columns = ["Rust (RustMesh)", "WordPress", "Node.js"]
+rows = [
+  { label = "Website là gì", values = ["Chủ yếu là trang tĩnh", "Ứng dụng cộng plugin", "Một dịch vụ đang chạy"] },
+  { label = "Khu quản trị", values = ["Có thể không cần quản trị cơ sở dữ liệu", "Thường là bảng plugin", "Thường là API riêng"] },
+  { label = "Lưu trữ", values = ["Hosting tĩnh là đủ", "Cần hosting PHP", "Cần máy chủ"] },
+  { label = "Việc hàng ngày", values = ["Chủ yếu sửa nội dung", "Plugin và giao diện cần cập nhật", "Thư viện và hệ thống cần cập nhật"] },
+  { label = "Kiểm tra trước khi lên sóng", values = ["Trình biên dịch và kiểm tra trang", "Lỗi plugin thường hiện sau", "Độ phủ kiểm thử tùy dự án"] },
+]

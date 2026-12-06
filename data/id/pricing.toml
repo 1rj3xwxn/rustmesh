@@ -1,0 +1,58 @@
+# Paket harga (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Harga"
+title = "Harga tercantum di bawah."
+intro = "Setiap paket adalah harga sekali bayar. Jumlah halaman, bahasa, dan hari dukungan tertulis di paket. Penawaran tertulis mengonfirmasinya sebelum kerja dimulai. Situs perusahaan statis bisa diletakkan di GitHub Pages. Jika server dibutuhkan, biayanya ditulis di penawaran."
+popular = "Paket yang disarankan"
+cta = "Mulai"
+
+[[plans]]
+name = "Launch"
+price = "$299"
+price_note = "sekali bayar"
+audience = "Untuk situs perusahaan dengan halaman produk."
+timeline = "Sekitar 7–10 hari"
+featured = false
+features = [
+  "Sampai 6 halaman, termasuk halaman produk",
+  "Desain khusus, mengutamakan ponsel",
+  "Pemeriksaan Lighthouse dan SEO di halaman sebelum tayang",
+  "WhatsApp, formulir pertanyaan, dan analitik",
+  "Bantuan menyambungkan GitHub Pages atau hosting yang Anda pilih",
+  "14 hari dukungan gratis",
+]
+
+[[plans]]
+name = "Growth"
+price = "$899"
+price_note = "sekali bayar"
+audience = "Untuk eksportir dan merek yang butuh situs dwibahasa dengan CMS."
+timeline = "Sekitar 3–4 minggu"
+featured = true
+features = [
+  "Semua yang ada di Launch",
+  "Sampai 20 halaman, dua bahasa",
+  "Katalog produk dan panel admin",
+  "Leptos + Axum full-stack",
+  "Blog, skema SEO, dan pelacakan Google Ads",
+  "CI/CD dan tes otomatis",
+  "30 hari dukungan gratis",
+]
+
+[[plans]]
+name = "Platform"
+price = "Mulai $2,499"
+price_note = "penawaran tetap"
+audience = "Untuk toko online, SaaS, dan aplikasi web khusus."
+timeline = "6–12 minggu"
+featured = false
+features = [
+  "Semua yang ada di Growth",
+  "Workspace Cargo berarsitektur bersih",
+  "E-commerce, pembayaran, dan akun pengguna",
+  "API REST / GraphQL dan WebSockets",
+  "Pemeriksaan API dan dependensi sebelum tayang",
+  "Pemantauan, log, dan peringatan",
+  "90 hari dukungan gratis",
+]

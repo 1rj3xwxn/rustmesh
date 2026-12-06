@@ -1,0 +1,97 @@
+# Khung trang và các khối ngắn (tiếng Việt).
+
+[meta]
+title = "RustMesh — Website cho nhà xuất khẩu"
+description = "Website đa ngôn ngữ, cửa hàng và ứng dụng web cho nhà xuất khẩu, xây bằng Rust. Phạm vi và giá được viết trước khi làm, mã nguồn đưa vào GitHub của bạn."
+
+[nav]
+services = "Dịch vụ"
+work = "Công trình"
+stack = "Công nghệ Rust"
+process = "Quy trình"
+pricing = "Giá"
+reviews = "Những gì kiểm được"
+faq = "Câu hỏi"
+cta = "Nhận báo giá"
+language_switch = "Ngôn ngữ"
+language_menu = "Ngôn ngữ"
+menu = "Menu"
+skip = "Tới nội dung"
+
+[hero]
+eyebrow = "Xưởng phát triển web bằng Rust"
+title = "Làm website theo yêu cầu."
+title_accent = "Trao đổi với chúng tôi."
+subtitle = "Chúng tôi làm website đa ngôn ngữ, cửa hàng và ứng dụng web bằng Rust cho nhà xuất khẩu. Phạm vi và giá được viết trước khi làm, mã nguồn đưa vào GitHub của bạn."
+primary_cta = "Nhận báo giá miễn phí trên WhatsApp"
+secondary_cta = "Xem công trình"
+proof = ["Liên hệ bằng WhatsApp hoặc email", "Phạm vi và giá viết trong báo giá", "Mã nguồn vào GitHub của bạn"]
+metric_speed = "Thời gian tải trang trung bình"
+metric_score = "Điểm Lighthouse"
+code_caption = "Đoạn mã ví dụ, cho thấy công nghệ chúng tôi dùng"
+
+[trust]
+label = "Công cụ dùng trong dự án"
+names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
+
+[stats]
+items = [
+  { value = "Nhiều", label = "Ngôn ngữ ghi trong báo giá" },
+  { value = "5", label = "Website mẫu đang mở được" },
+  { value = "GitHub", label = "Mã nguồn vào tài khoản của bạn" },
+  { value = "Văn bản", label = "Phạm vi và giá chốt trước" },
+]
+
+[cases]
+visit = "Mở website"
+
+[guarantee]
+title = "Cách chúng tôi làm việc"
+items = [
+  { title = "Duyệt thiết kế trước", text = "Bạn duyệt bản mẫu bấm được trước khi chúng tôi viết dòng mã đầu tiên." },
+  { title = "Số lần sửa ghi trong báo giá", text = "Trước khi chốt thiết kế, thay đổi theo báo giá đã viết." },
+  { title = "Sửa nhỏ sau khi lên sóng", text = "Gói Launch gồm 14 ngày, Growth 30 ngày, Platform 90 ngày, cho sửa nhỏ và lỗi." },
+]
+
+[contact]
+eyebrow = "Bắt đầu dự án"
+title = "Nói nhu cầu của bạn. Bạn nhận báo giá bằng văn bản sau khi chúng tôi xác nhận."
+subtitle = "Gửi tóm tắt bên dưới hoặc nhắn WhatsApp. Người trả lời là người làm dự án."
+whatsapp_cta = "Nhắn trên WhatsApp"
+whatsapp_note = "Trả lời bằng WhatsApp"
+email_note = "Cho bản mô tả dài và tệp đính kèm"
+form_title = "Tóm tắt dự án"
+name = "Tên của bạn"
+email = "Email"
+project_type = "Loại dự án"
+project_types = ["Website xuất khẩu B2B", "Cửa hàng trực tuyến", "Ứng dụng web / SaaS", "Làm lại hoặc chuyển nền tảng", "Chưa chắc"]
+budget = "Ngân sách"
+budgets = ["Dưới $500", "$500 – $1,000", "$1,000 – $3,000", "$3,000+"]
+details = "Chi tiết dự án (không bắt buộc)"
+details_placeholder = "Ngành của bạn, thị trường mục tiêu, website tham khảo, hạn chót…"
+submit = "Gửi tóm tắt qua WhatsApp"
+privacy_note = "Chúng tôi không chia sẻ thông tin của bạn. Bản tóm tắt mở trong WhatsApp để bạn được trả lời trực tiếp."
+
+[brief]
+greeting = "Chào RustMesh! Đây là tóm tắt dự án của tôi:"
+name = "Tên"
+email = "Email"
+project_type = "Loại dự án"
+budget = "Ngân sách"
+details = "Chi tiết"
+
+[whatsapp]
+default_message = "Chào RustMesh! Tôi muốn làm một website. Mình nói chuyện được không?"
+plan_message = "Chào RustMesh! Tôi quan tâm gói {plan}. Mình nói chuyện được không?"
+float_label = "Nhắn cho chúng tôi"
+float_note = "WhatsApp"
+
+[footer]
+tagline = "Website, cửa hàng và ứng dụng web xây bằng Rust."
+privacy = "Chính sách quyền riêng tư"
+rights = "Đã đăng ký bản quyền."
+
+[not_found]
+title = "Không thấy trang"
+text = "Trang bạn tìm không có hoặc đã chuyển chỗ."
+back = "Về trang chủ"

@@ -1,0 +1,46 @@
+# الأعمال: مواقع عملاء حقيقية (العربية).
+
+[heading]
+eyebrow = "أعمال مختارة"
+title = "مواقع يمكنك فتحها وتصفحها."
+intro = "بعض المشاريع الحديثة لمصنّعين ومصدّرين ومتاجر. كلها تعمل الآن، فافتحها وجربها بنفسك."
+
+[[items]]
+client = "Injetron"
+industry = "حقن وقود الديزل · تصدير للشركات"
+url = "https://injetron.com/"
+image = "injetron.jpg"
+summary = "موقع صناعي لمورّد حاقنات الديزل، مع كتالوج منتجات بلغتين ورابط استفسار واتساب بجانب المنتجات."
+highlights = ["English / 中文", "كتالوج المنتجات", "استفسارات واتساب"]
+
+[[items]]
+client = "CK PowerTech"
+industry = "محركات مُعاد تصنيعها · تصدير عالمي"
+url = "https://rovertoyoengines.com/"
+image = "ck-powertech.jpg"
+summary = "موقع لمصنع يشحن محركات Toyota وLand Rover وAudi، مع كتالوج رموز المحركات وقصة إعادة التصنيع وروابط طلب عرض سعر."
+highlights = ["12 عائلة محركات", "شرح العملية", "تواصل بعدة قنوات"]
+
+[[items]]
+client = "Henan Jiuzhou Trading"
+industry = "آلات ثقيلة وشاحنات · تصدير"
+url = "https://www.henanjiuzhou.cn/"
+image = "henan-jiuzhou.jpg"
+summary = "موقع لمصدّر حفارات وشاحنات HOWO ومقطورات، مع بطاقات منتجات حسب المواصفات وأرقام ثقة ورحلة من أربع خطوات من الاستفسار إلى التسليم."
+highlights = ["بطاقات المواصفات", "أرقام متحركة", "دردشة وواتساب"]
+
+[[items]]
+client = "Boligold"
+industry = "تغليف غذائي · مصنع"
+url = "https://www.boligold.com/"
+image = "boligold.jpg"
+summary = "موقع تقوده الصور لعبوات الحلويات من PS وPET وPP حسب المادة، مع معرض تطبيقات ومسار OEM من العينة إلى الإنتاج الكمي."
+highlights = ["كتالوج المواد", "معرض التطبيقات", "مسار OEM"]
+
+[[items]]
+client = "Yunnan Chenqin Trading"
+industry = "تجارة إلكترونية عابرة للحدود"
+url = "https://yncqsmyxgs.com/"
+image = "chenqin.jpg"
+summary = "متجر متعدد الفئات للملابس والأحذية والتغليف والآلات، مع بحث عن المنتجات وسلة وأسعار بعدة عملات وتبديل اللغة."
+highlights = ["بحث وسلة", "عملات متعددة", "لغات متعددة"]

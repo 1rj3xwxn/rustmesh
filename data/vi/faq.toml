@@ -1,0 +1,39 @@
+# Câu hỏi thường gặp (tiếng Việt).
+
+[heading]
+eyebrow = "Câu hỏi"
+title = "Có câu hỏi? Đây là câu trả lời."
+more = "Vẫn còn câu hỏi?"
+more_cta = "Hỏi chúng tôi trên WhatsApp"
+
+[[items]]
+question = "Vì sao làm website bằng Rust thay vì WordPress?"
+answer = "Website công ty thường là trang tĩnh từ Zola. Cửa hàng và khu quản trị dùng Axum cho API. WordPress dùng plugin và bảng điều khiển. Báo giá nói dự án dùng cách nào."
+
+[[items]]
+question = "Rust có quá mức cho một website công ty không?"
+answer = "Không, nếu dùng đúng công cụ. Với website giới thiệu và xuất khẩu chúng tôi dùng Zola, trình tạo trang tĩnh bằng Rust. Trang là tệp tĩnh, không có bảng plugin, và có thể đặt trên hosting tĩnh. Rust full-stack được dành cho dự án thực sự cần nó."
+
+[[items]]
+question = "Tôi có thể tự cập nhật sản phẩm và nội dung không?"
+answer = "Chữ, hình và sản phẩm được sửa theo cách dự án đã thống nhất. Biên bản bàn giao giải thích cách làm."
+
+[[items]]
+question = "Ai sở hữu mã nguồn và website?"
+answer = "Mã nguồn nằm trong tài khoản GitHub của bạn, và tên miền đăng ký dưới tên bạn."
+
+[[items]]
+question = "Thanh toán thế nào?"
+answer = "Đặt cọc 50% để bắt đầu và 50% khi lên sóng. Dự án lớn chia theo mốc. Chúng tôi nhận PayPal, Wise, chuyển khoản, Alipay và WeChat Pay."
+
+[[items]]
+question = "Website có lên Google và dùng được với Google Ads không?"
+answer = "Website có URL sạch, sitemap, dữ liệu có cấu trúc và thẻ ngôn ngữ, cùng Google Analytics và đo chuyển đổi quảng cáo. Thứ hạng còn phụ thuộc từ khóa và nội dung trang."
+
+[[items]]
+question = "Nếu tôi không hài lòng với thiết kế thì sao?"
+answer = "Bạn xem thiết kế trước khi phát triển. Số lần sửa được viết trong báo giá. Sau khi thiết kế được xác nhận, chúng tôi làm các trang đã thống nhất."
+
+[[items]]
+question = "Sau khi lên sóng thì sao?"
+answer = "Launch gồm 14 ngày, Growth 30 ngày và Platform 90 ngày sửa nhỏ và sửa lỗi. Sau đó bạn có thể thêm gói chăm sóc hàng tháng, hoặc lấy ghi chú và tiếp tục với đội của mình."

@@ -1,0 +1,59 @@
+# Quy trình làm việc (tiếng Việt).
+
+[heading]
+eyebrow = "Cách chúng tôi làm"
+title = "Từ bản tóm tắt đến lúc lên sóng."
+intro = "Công việc đi qua tóm tắt, thiết kế, xây dựng, kiểm tra và lên sóng. Mỗi giai đoạn có thứ bạn có thể xem."
+deliverables_label = "Sản phẩm bàn giao"
+standards_title = "Chuẩn kỹ thuật trên mọi dự án"
+
+standards = [
+  "cargo fmt và clippy chạy trước khi một thay đổi được gộp",
+  "Các bài kiểm thử ghi trong báo giá chạy trên CI",
+  "Biểu mẫu, liên kết và thư viện được kiểm trước khi lên sóng",
+  "Trang được xem bằng Lighthouse trước khi lên sóng",
+  "Hình có chữ thay thế, và nút dùng được từ bàn phím",
+  "Thay đổi được đọc trước khi gộp",
+]
+
+[[phases]]
+title = "Làm rõ yêu cầu"
+duration = "Ngày 1–2"
+summary = "Chúng tôi làm rõ mục tiêu, người mua và thước đo thành công, rồi chuyển thành câu chuyện người dùng với tiêu chí nghiệm thu rõ."
+deliverables = ["Đặc tả yêu cầu", "Sơ đồ trang và câu chuyện người dùng", "Báo giá và tiến độ cố định"]
+
+[[phases]]
+title = "Thiết kế UX / UI"
+duration = "Ngày 2–5"
+summary = "Chúng tôi bắt đầu bằng khung dây và kết thúc bằng bản mẫu Figma bấm được. Bạn duyệt từng màn hình trước khi có mã."
+deliverables = ["Khung dây", "Bản mẫu Figma", "Hệ thống thiết kế"]
+
+[[phases]]
+title = "Kiến trúc và thiết kế kỹ thuật"
+duration = "Ngày 4–6"
+summary = "Chúng tôi xác định mô hình nghiệp vụ, hợp đồng API và hạ tầng, và ghi lại từng quyết định chính."
+deliverables = ["Mô hình nghiệp vụ và dữ liệu", "Hợp đồng OpenAPI", "ADR"]
+
+[[phases]]
+title = "Phát triển theo vòng"
+duration = "Sprint 1 tuần"
+summary = "Nhánh Git với đọc mã trên mọi thay đổi, cộng bản demo staging cuối mỗi sprint."
+deliverables = ["Demo staging hàng tuần", "Báo cáo sprint", "Mã trên GitHub của bạn"]
+
+[[phases]]
+title = "Đảm bảo chất lượng"
+duration = "Mỗi sprint"
+summary = "Kiểm tra theo báo giá, rồi các trang được mở trên điện thoại và trình duyệt máy tính."
+deliverables = ["Ghi chú kiểm thử", "Ghi chú kiểm trang", "Kiểm tra bảo mật thư viện"]
+
+[[phases]]
+title = "Lên sóng và bàn giao"
+duration = "Ngày lên sóng"
+summary = "Phát hành qua CI/CD, thêm sitemap và phân tích, và bàn giao ghi chú ngắn về cách sửa nội dung."
+deliverables = ["Lên sóng sản phẩm", "Ghi chú bàn giao", "Cách sửa nội dung"]
+
+[[phases]]
+title = "Sau khi lên sóng"
+duration = "Tiếp diễn"
+summary = "Hỗ trợ miễn phí sau khi lên sóng, rồi gói chăm sóc tháng tùy chọn cho cập nhật nội dung, bảo trì bảo mật và sao lưu định kỳ."
+deliverables = ["Thời gian hỗ trợ miễn phí", "Cập nhật nội dung và bảo mật", "Nhật ký sao lưu"]

@@ -1,0 +1,36 @@
+# Language switcher and HTML metadata. Labels stay in each language's own name.
+
+[[items]]
+code = "en"
+label = "English"
+html_lang = "en"
+dir = "ltr"
+locale = "en_US"
+
+[[items]]
+code = "zh"
+label = "中文"
+html_lang = "zh-CN"
+dir = "ltr"
+locale = "zh_CN"
+
+[[items]]
+code = "vi"
+label = "Tiếng Việt"
+html_lang = "vi"
+dir = "ltr"
+locale = "vi_VN"
+
+[[items]]
+code = "id"
+label = "Bahasa Indonesia"
+html_lang = "id"
+dir = "ltr"
+locale = "id_ID"
+
+[[items]]
+code = "ar"
+label = "العربية"
+html_lang = "ar"
+dir = "rtl"
+locale = "ar"

@@ -1,0 +1,36 @@
+# Bagian layanan (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Layanan"
+title = "Yang bisa kami buat."
+intro = "Halaman arahan, situs perusahaan, toko, dan aplikasi web. Jadwalnya tertulis di penawaran."
+
+[[items]]
+icon = "globe"
+title = "Situs ekspor B2B"
+summary = "Situs multibahasa untuk pabrikan dan eksportir, dengan katalog produk, lembar spesifikasi, dan tautan pertanyaan WhatsApp di halaman yang sama."
+
+[[items]]
+icon = "bolt"
+title = "Halaman arahan untuk iklan"
+summary = "Halaman statis yang dibuat dengan Zola, cocok untuk Google Ads: berkas halaman kecil, tawaran yang jelas, dan pelacakan konversi yang tersambung."
+
+[[items]]
+icon = "cart"
+title = "Toko daring"
+summary = "Toko online dengan API Rust, dan pembayaran multi-mata uang lewat Stripe dan PayPal."
+
+[[items]]
+icon = "layers"
+title = "Aplikasi web dan portal"
+summary = "Portal pelanggan, dasbor, dan sistem pemesanan yang dibuat dengan Leptos dan Axum."
+
+[[items]]
+icon = "refresh"
+title = "Desain ulang dan migrasi"
+summary = "Pindahkan situs WordPress, PHP, atau Node halaman demi halaman. Situs lama bisa tetap online selama proses itu."
+
+[[items]]
+icon = "wrench"
+title = "Paket perawatan dan pertumbuhan"
+summary = "Pemeriksaan keamanan bulanan, pemantauan waktu aktif, pembaruan konten, dan cadangan berkala setelah tayang."

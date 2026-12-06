@@ -1,0 +1,32 @@
+# Arsitektur bersih (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Arsitektur"
+title = "Arsitektur bersih, supaya perangkat lunak tetap mudah diubah."
+intro = "Setiap proyek full-stack mengikuti desain berlapis. Aturan bisnis berada di inti tanpa ketergantungan kerangka, dan basis data, penyedia pembayaran, atau antarmuka bisa diganti tanpa menulis ulang."
+rule = "Ketergantungan hanya mengarah ke dalam"
+tree_caption = "Tata letak proyek yang umum"
+
+[[layers]]
+crate = "web"
+name = "Lapisan antarmuka"
+tech = "Handler Axum · UI Leptos"
+responsibility = "Mengubah permintaan HTTP dan kejadian antarmuka menjadi panggilan use case. Tidak ada aturan bisnis di sini."
+
+[[layers]]
+crate = "infrastructure"
+name = "Adaptor"
+tech = "SQLx · Redis · Stripe · SMTP"
+responsibility = "Mengisi port dengan basis data dan API pihak ketiga yang nyata, sehingga masing-masing bisa diganti."
+
+[[layers]]
+crate = "application"
+name = "Use case"
+tech = "Port (trait) · Perintah · Kueri"
+responsibility = "Mengatur alur bisnis, seperti mengirim pertanyaan atau membuat pesanan, lewat port abstrak."
+
+[[layers]]
+crate = "domain"
+name = "Inti domain"
+tech = "Entitas · Objek nilai · Peristiwa"
+responsibility = "Aturan bisnis murni dalam Rust, cepat diuji dan jarang berubah."

@@ -1,0 +1,46 @@
+# Tumpukan Rust (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Tumpukan Rust kami"
+title = "Tumpukan web Rust modern, dipilih untuk produksi."
+intro = "Kami memakai alat Rust yang punya dokumentasi dan masih diperbarui."
+
+[[layers]]
+name = "Antarmuka"
+description = "Rust dirender di server atau dikompilasi ke WebAssembly."
+tools = [
+  { name = "Leptos", role = "Kerangka full-stack: reaktivitas halus, SSR dan hydration, fungsi server." },
+  { name = "Dioxus", role = "Satu kode untuk web, desktop, dan ponsel, dengan cara kerja yang mirip React." },
+  { name = "Yew", role = "Kerangka WebAssembly berbasis komponen untuk aplikasi satu halaman." },
+  { name = "Zola", role = "Pembuat situs statis untuk situs perusahaan, halaman pemasaran, dan blog." },
+]
+
+[[layers]]
+name = "Backend dan API"
+description = "Layanan asinkron untuk API situs."
+tools = [
+  { name = "Axum", role = "Kerangka web dari tim Tokio, dibangun di atas middleware Tower." },
+  { name = "Actix Web", role = "Kerangka web lain yang banyak dipakai." },
+  { name = "Tokio", role = "Runtime asinkron yang banyak dipakai." },
+  { name = "Serde", role = "Membaca dan menulis JSON, TOML, dan format umum lain." },
+]
+
+[[layers]]
+name = "Data dan penyimpanan"
+description = "Kueri bisa diperiksa terhadap basis data saat kompilasi."
+tools = [
+  { name = "SQLx", role = "Perangkat SQL asinkron yang mencocokkan kueri dengan basis data sungguhan saat kompilasi." },
+  { name = "SeaORM", role = "ORM asinkron untuk CRUD dan panel admin." },
+  { name = "PostgreSQL", role = "Basis data relasional yang dipakai proyek secara bawaan." },
+  { name = "Redis", role = "Cache, sesi, pembatasan laju, dan antrean pekerjaan." },
+]
+
+[[layers]]
+name = "Kualitas dan operasi"
+description = "Log dan rilis bisa disambungkan ke proyek."
+tools = [
+  { name = "Cargo + Clippy", role = "Memformat dan memeriksa kode." },
+  { name = "tracing + OpenTelemetry", role = "Log terstruktur, metrik, dan jejak terdistribusi." },
+  { name = "Docker", role = "Mengemas program ke dalam container untuk deployment." },
+  { name = "GitHub Actions", role = "Menjalankan tes dan rilis." },
+]

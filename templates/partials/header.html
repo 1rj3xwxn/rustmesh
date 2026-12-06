@@ -18,11 +18,30 @@
 
     <div class="site-header__actions">
       {%- if current is defined %}
-      {%- for t in current.translations %}
-      {%- if t.lang != lang %}
-      <a class="lang-switch" href="{{ t.permalink }}" hreflang="{{ t.lang }}" lang="{{ t.lang }}" data-lang-switch="{{ t.lang }}">{{ site.nav.language_switch }}</a>
-      {%- endif %}
-      {%- endfor %}
+      <details class="lang-menu">
+        <summary class="lang-switch" aria-label="{{ site.nav.language_menu }}">
+          {%- for item in lang_meta.items -%}
+            {%- if item.code == lang %}{{ item.label }}{% endif -%}
+          {%- endfor -%}
+        </summary>
+        <div class="lang-menu__list">
+          {%- for item in lang_meta.items %}
+          {%- set_global lang_href = "" -%}
+          {%- if item.code == lang -%}
+            {%- set_global lang_href = current.permalink -%}
+          {%- else -%}
+            {%- for t in current.translations -%}
+              {%- if t.lang == item.code -%}
+                {%- set_global lang_href = t.permalink -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endif -%}
+          {%- if lang_href != "" %}
+          <a class="lang-menu__option{% if item.code == lang %} is-current{% endif %}" href="{{ lang_href }}" hreflang="{{ item.html_lang }}" lang="{{ item.html_lang }}" data-lang-switch="{{ item.code }}"{% if item.code == lang %} aria-current="true"{% endif %}>{{ item.label }}</a>
+          {%- endif %}
+          {%- endfor %}
+        </div>
+      </details>
       {%- endif %}
       <a class="btn btn--primary btn--sm" data-whatsapp="header" href="#contact">{{ site.nav.cta }}</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-label="{{ site.nav.menu }}">

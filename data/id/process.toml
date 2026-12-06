@@ -1,0 +1,59 @@
+# Cara kerja (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Cara kami bekerja"
+title = "Dari ringkasan sampai tayang."
+intro = "Pekerjaan bergerak lewat ringkasan, desain, pembangunan, pemeriksaan, dan peluncuran. Setiap tahap punya sesuatu yang bisa Anda lihat."
+deliverables_label = "Hasil serahan"
+standards_title = "Standar teknik di setiap proyek"
+
+standards = [
+  "cargo fmt dan clippy dijalankan sebelum perubahan digabung",
+  "Tes yang disebut di penawaran berjalan di CI",
+  "Formulir, tautan, dan dependensi diperiksa sebelum tayang",
+  "Halaman dilihat dengan Lighthouse sebelum tayang",
+  "Gambar punya teks alternatif, dan tombol bisa dipakai dari kibor",
+  "Perubahan dibaca sebelum digabung",
+]
+
+[[phases]]
+title = "Penemuan dan kebutuhan"
+duration = "Hari 1–2"
+summary = "Kami menjernihkan tujuan, pembeli sasaran, dan ukuran keberhasilan, lalu mengubahnya menjadi cerita pengguna dengan kriteria penerimaan yang jelas."
+deliverables = ["Spesifikasi kebutuhan", "Peta situs dan cerita pengguna", "Penawaran dan jadwal tetap"]
+
+[[phases]]
+title = "Desain UX / UI"
+duration = "Hari 2–5"
+summary = "Kami mulai dari wireframe dan selesai dengan prototipe Figma yang bisa diklik. Anda menyetujui setiap layar sebelum ada kode."
+deliverables = ["Wireframe", "Prototipe Figma", "Sistem desain"]
+
+[[phases]]
+title = "Arsitektur dan desain teknis"
+duration = "Hari 4–6"
+summary = "Kami menetapkan model domain, kontrak API, dan infrastruktur, lalu mencatat setiap keputusan penting."
+deliverables = ["Model domain dan data", "Kontrak OpenAPI", "ADR"]
+
+[[phases]]
+title = "Pengembangan berulang"
+duration = "Sprint 1 minggu"
+summary = "Cabang Git dengan tinjauan kode pada setiap perubahan, plus demo staging di akhir setiap sprint."
+deliverables = ["Demo staging mingguan", "Laporan sprint", "Kode di GitHub Anda"]
+
+[[phases]]
+title = "Jaminan kualitas"
+duration = "Setiap sprint"
+summary = "Pemeriksaan mengikuti penawaran, lalu halaman dibuka di ponsel dan peramban desktop."
+deliverables = ["Catatan tes", "Catatan pemeriksaan halaman", "Pemeriksaan keamanan dependensi"]
+
+[[phases]]
+title = "Tayang dan serah terima"
+duration = "Hari tayang"
+summary = "Rilis lewat CI/CD, tambah sitemap dan analitik, lalu serahkan catatan singkat tentang cara mengubah konten."
+deliverables = ["Peluncuran produksi", "Catatan serah terima", "Cara mengubah konten"]
+
+[[phases]]
+title = "Setelah tayang"
+duration = "Berlanjut"
+summary = "Dukungan gratis setelah tayang, lalu perawatan bulanan opsional untuk pembaruan konten, pemeliharaan keamanan, dan cadangan berkala."
+deliverables = ["Periode dukungan gratis", "Pembaruan konten dan keamanan", "Log cadangan"]

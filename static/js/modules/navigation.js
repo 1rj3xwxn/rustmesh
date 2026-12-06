@@ -35,10 +35,23 @@ function setupMobileMenu(toggle, menu) {
 }
 
 /**
+ * Closes the language menu when the visitor clicks outside it.
+ * @param {HTMLDetailsElement | null} menu - The language dropdown.
+ * @returns {void}
+ */
+function setupLanguageMenu(menu) {
+  if (!menu) return;
+  document.addEventListener("click", (event) => {
+    if (!menu.contains(event.target)) menu.removeAttribute("open");
+  });
+}
+
+/**
  * Initialises all header behaviour.
  * @returns {void}
  */
 export function initNavigation() {
   elevateOnScroll(document.querySelector(".site-header"));
   setupMobileMenu(document.querySelector(".nav-toggle"), document.querySelector(".nav"));
+  setupLanguageMenu(document.querySelector(".lang-menu"));
 }

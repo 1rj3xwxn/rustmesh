@@ -11,11 +11,11 @@ cta = "立即咨询"
 name = "入门版"
 price = "¥1,999"
 price_note = "一次性"
-audience = "适合先做一版小体量官网的企业。"
+audience = "适合要产品页的企业官网。"
 timeline = "参考工期 7–10 天"
 featured = false
 features = [
-  "最多 6 个页面，Zola 静态网站",
+  "最多 6 个页面，含产品页",
   "定制设计，移动端优先",
   "上线前做 Lighthouse 检查和站内 SEO",
   "WhatsApp、询盘表单与数据分析",

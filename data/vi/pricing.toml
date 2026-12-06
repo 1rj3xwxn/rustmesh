@@ -1,0 +1,58 @@
+# Bảng giá (tiếng Việt).
+
+[heading]
+eyebrow = "Giá"
+title = "Giá được liệt kê bên dưới."
+intro = "Mỗi gói là một lần thanh toán. Số trang, ngôn ngữ và ngày hỗ trợ ghi trên gói. Báo giá bằng văn bản xác nhận chúng trước khi làm. Website công ty tĩnh có thể đặt trên GitHub Pages. Nếu cần máy chủ, chi phí được viết trong báo giá."
+popular = "Gói gợi ý"
+cta = "Bắt đầu"
+
+[[plans]]
+name = "Launch"
+price = "$299"
+price_note = "một lần"
+audience = "Cho website công ty có trang sản phẩm."
+timeline = "Khoảng 7–10 ngày"
+featured = false
+features = [
+  "Tối đa 6 trang, gồm trang sản phẩm",
+  "Thiết kế riêng, ưu tiên điện thoại",
+  "Kiểm tra Lighthouse và SEO trên trang trước khi lên sóng",
+  "WhatsApp, biểu mẫu hỏi hàng và phân tích",
+  "Hỗ trợ nối GitHub Pages hoặc hosting bạn chọn",
+  "14 ngày hỗ trợ miễn phí",
+]
+
+[[plans]]
+name = "Growth"
+price = "$899"
+price_note = "một lần"
+audience = "Cho nhà xuất khẩu và thương hiệu cần website song ngữ có CMS."
+timeline = "Khoảng 3–4 tuần"
+featured = true
+features = [
+  "Mọi thứ trong Launch",
+  "Tối đa 20 trang, hai ngôn ngữ",
+  "Danh mục sản phẩm và bảng quản trị",
+  "Leptos + Axum full-stack",
+  "Blog, schema SEO và theo dõi Google Ads",
+  "CI/CD và kiểm thử tự động",
+  "30 ngày hỗ trợ miễn phí",
+]
+
+[[plans]]
+name = "Platform"
+price = "Từ $2,499"
+price_note = "báo giá cố định"
+audience = "Cho cửa hàng, SaaS và ứng dụng web riêng."
+timeline = "6–12 tuần"
+featured = false
+features = [
+  "Mọi thứ trong Growth",
+  "Workspace Cargo theo kiến trúc sạch",
+  "Thương mại điện tử, thanh toán và tài khoản",
+  "API REST / GraphQL và WebSockets",
+  "Kiểm tra API và thư viện trước khi lên sóng",
+  "Giám sát, nhật ký và cảnh báo",
+  "90 ngày hỗ trợ miễn phí",
+]

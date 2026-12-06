@@ -1,0 +1,22 @@
+# Những điểm khách có thể tự kiểm (tiếng Việt).
+
+[heading]
+eyebrow = "Những gì kiểm được"
+title = "Những điều bạn có thể tự xác minh."
+intro = "Bốn điểm này được viết vào báo giá và biên bản bàn giao."
+
+[[items]]
+title = "Website mẫu mở được"
+text = "Mỗi công trình dẫn tới một website đang chạy. Bạn có thể vào xem."
+
+[[items]]
+title = "Phạm vi và giá đến trước"
+text = "Trước khi phát triển, các trang, giá và tiến độ được xác nhận bằng văn bản."
+
+[[items]]
+title = "Mã nguồn nằm trong GitHub của bạn"
+text = "Kho mã nằm trong tài khoản của bạn, và tên miền đăng ký dưới tên bạn."
+
+[[items]]
+title = "Bàn giao đúng phần đã xác nhận"
+text = "Bạn nhận các trang và tính năng đã xác nhận bằng văn bản."

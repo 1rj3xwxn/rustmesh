@@ -1,0 +1,32 @@
+# Mengapa Rust (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Mengapa Rust"
+title = "Yang berubah saat situs dibuat dengan Rust."
+intro = "Dalam survei pengembang Stack Overflow, Rust dikagumi bertahun-tahun. Untuk sebuah proyek, itu berarti tiga hal:"
+
+[[benefits]]
+icon = "bolt"
+title = "Halaman bisa tetap ringan"
+text = "Halaman statis adalah berkas kecil, yang membantu di jaringan lambat. Waktu muat yang sebenarnya tergantung pada halaman dan koneksi pengunjung."
+
+[[benefits]]
+icon = "shield"
+title = "Lebih sedikit yang harus diawasi"
+text = "Situs statis tidak punya basis data dan tidak punya dasbor plugin."
+
+[[benefits]]
+icon = "coins"
+title = "Hosting bisa tetap sederhana"
+text = "Situs statis bisa memakai hosting statis gratis. Saat server dibutuhkan, ukurannya mengikuti lalu lintas."
+
+[comparison]
+caption = "Bagaimana pilihannya berbeda"
+columns = ["Rust (RustMesh)", "WordPress", "Node.js"]
+rows = [
+  { label = "Situs itu apa", values = ["Sebagian besar halaman statis", "Aplikasi plus plugin", "Layanan yang terus berjalan"] },
+  { label = "Area admin", values = ["Bisa tanpa admin basis data", "Biasanya dasbor plugin", "Biasanya API khusus"] },
+  { label = "Hosting", values = ["Hosting statis cukup", "Perlu hosting PHP", "Perlu server"] },
+  { label = "Urusan sehari-hari", values = ["Sebagian besar sunting konten", "Plugin dan tema perlu pembaruan", "Dependensi dan sistem perlu pembaruan"] },
+  { label = "Pemeriksaan sebelum tayang", values = ["Kompiler dan pemeriksaan halaman", "Masalah plugin sering muncul belakangan", "Cakupan tes tergantung proyek"] },
+]

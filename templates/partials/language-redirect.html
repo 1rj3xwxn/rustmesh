@@ -4,14 +4,17 @@
   Crawlers are never redirected, so every language version stays indexable.
   Expects `current` (section or page) and `lang` in context.
 -#}
-{%- if current is defined and current.translations | length > 1 %}
+{%- if current is defined %}
 <script>
   (function () {
     var STORAGE_KEY = "preferred-language";
     var currentLang = {{ lang | json_encode() | safe }};
     var urlsByLang = {
+      {{ lang | json_encode() | safe }}: {{ current.permalink | json_encode() | safe }}
       {%- for t in current.translations %}
-      {{ t.lang | json_encode() | safe }}: {{ t.permalink | json_encode() | safe }}{% if not loop.last %},{% endif %}
+      {%- if t.lang != lang %},
+      {{ t.lang | json_encode() | safe }}: {{ t.permalink | json_encode() | safe }}
+      {%- endif %}
       {%- endfor %}
     };
 

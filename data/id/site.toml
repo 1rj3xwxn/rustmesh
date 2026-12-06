@@ -1,0 +1,97 @@
+# Kerangka halaman dan bagian pendek (Bahasa Indonesia).
+
+[meta]
+title = "RustMesh — Situs untuk eksportir"
+description = "Situs multibahasa, toko online, dan aplikasi web untuk eksportir, dibuat dengan Rust. Lingkup dan harga ditulis sebelum kerja dimulai, dan kodenya masuk ke GitHub Anda."
+
+[nav]
+services = "Layanan"
+work = "Hasil kerja"
+stack = "Tumpukan Rust"
+process = "Proses"
+pricing = "Harga"
+reviews = "Yang bisa dicek"
+faq = "Pertanyaan"
+cta = "Minta penawaran"
+language_switch = "Bahasa"
+language_menu = "Bahasa"
+menu = "Menu"
+skip = "Loncat ke isi"
+
+[hero]
+eyebrow = "Studio pengembangan web Rust"
+title = "Pembuatan situs sesuai kebutuhan."
+title_accent = "Bicara dengan kami."
+subtitle = "Kami membuat situs multibahasa, toko online, dan aplikasi web dengan Rust untuk eksportir. Lingkup dan harga ditulis sebelum kerja dimulai, dan kodenya masuk ke GitHub Anda."
+primary_cta = "Minta penawaran gratis di WhatsApp"
+secondary_cta = "Lihat hasil kerja"
+proof = ["Hubungi lewat WhatsApp atau email", "Lingkup dan harga tertulis di penawaran", "Kode masuk ke GitHub Anda"]
+metric_speed = "Rata-rata waktu muat"
+metric_score = "Skor Lighthouse"
+code_caption = "Contoh kode, memperlihatkan alat yang kami pakai"
+
+[trust]
+label = "Alat yang dipakai di proyek"
+names = ["Zola", "Axum", "Leptos", "PostgreSQL", "GitHub Actions"]
+
+[stats]
+items = [
+  { value = "Multi", label = "Bahasa yang tertulis di penawaran" },
+  { value = "5", label = "Situs contoh yang bisa dibuka" },
+  { value = "GitHub", label = "Kode masuk ke akun Anda" },
+  { value = "Tertulis", label = "Lingkup dan harga disepakati dulu" },
+]
+
+[cases]
+visit = "Buka situs"
+
+[guarantee]
+title = "Cara kami bekerja"
+items = [
+  { title = "Desain disetujui dulu", text = "Anda menyetujui prototipe yang bisa diklik sebelum kami menulis satu baris kode." },
+  { title = "Revisi tercantum di penawaran", text = "Sebelum desain dikunci, perubahan mengikuti penawaran tertulis." },
+  { title = "Perubahan kecil setelah tayang", text = "Launch mencakup 14 hari, Growth 30 hari, Platform 90 hari, untuk suntingan kecil dan perbaikan." },
+]
+
+[contact]
+eyebrow = "Mulai proyek Anda"
+title = "Ceritakan kebutuhan Anda. Anda mendapat penawaran tertulis setelah kami mengonfirmasinya."
+subtitle = "Kirim ringkasan di bawah atau kirim pesan di WhatsApp. Orang yang membalas yang mengerjakan proyeknya."
+whatsapp_cta = "Ngobrol di WhatsApp"
+whatsapp_note = "Balasan lewat WhatsApp"
+email_note = "Untuk ringkasan panjang dan lampiran"
+form_title = "Ringkasan proyek"
+name = "Nama Anda"
+email = "Email"
+project_type = "Jenis proyek"
+project_types = ["Situs ekspor B2B", "Toko online", "Aplikasi web / SaaS", "Desain ulang atau migrasi", "Belum yakin"]
+budget = "Anggaran"
+budgets = ["Di bawah $500", "$500 – $1,000", "$1,000 – $3,000", "$3,000+"]
+details = "Detail proyek (opsional)"
+details_placeholder = "Industri Anda, pasar tujuan, situs acuan, tenggat…"
+submit = "Kirim ringkasan lewat WhatsApp"
+privacy_note = "Kami tidak membagikan data Anda. Ringkasan terbuka di WhatsApp supaya Anda mendapat balasan langsung."
+
+[brief]
+greeting = "Halo RustMesh! Ini ringkasan proyek saya:"
+name = "Nama"
+email = "Email"
+project_type = "Jenis proyek"
+budget = "Anggaran"
+details = "Detail"
+
+[whatsapp]
+default_message = "Halo RustMesh! Saya ingin membuat situs. Bisa kita bicara?"
+plan_message = "Halo RustMesh! Saya tertarik paket {plan}. Bisa kita bicara?"
+float_label = "Ngobrol dengan kami"
+float_note = "WhatsApp"
+
+[footer]
+tagline = "Situs, toko, dan aplikasi web yang dibuat dengan Rust."
+privacy = "Kebijakan privasi"
+rights = "Hak cipta dilindungi."
+
+[not_found]
+title = "Halaman tidak ditemukan"
+text = "Halaman yang Anda cari tidak ada atau sudah dipindah."
+back = "Kembali ke beranda"

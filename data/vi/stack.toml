@@ -1,0 +1,46 @@
+# Ngăn xếp Rust (tiếng Việt).
+
+[heading]
+eyebrow = "Ngăn xếp Rust của chúng tôi"
+title = "Ngăn xếp web Rust hiện đại, chọn cho sản phẩm thật."
+intro = "Chúng tôi dùng công cụ Rust có tài liệu và vẫn đang được cập nhật."
+
+[[layers]]
+name = "Giao diện"
+description = "Rust render trên máy chủ hoặc biên dịch sang WebAssembly."
+tools = [
+  { name = "Leptos", role = "Khung full-stack: phản ứng chi tiết, SSR và hydration, hàm trên máy chủ." },
+  { name = "Dioxus", role = "Một mã nguồn cho web, máy tính và điện thoại, cách làm gần với React." },
+  { name = "Yew", role = "Khung WebAssembly theo thành phần, dùng cho ứng dụng một trang." },
+  { name = "Zola", role = "Trình tạo trang tĩnh cho website công ty, trang giới thiệu và blog." },
+]
+
+[[layers]]
+name = "Máy chủ và API"
+description = "Dịch vụ bất đồng bộ cho API của website."
+tools = [
+  { name = "Axum", role = "Khung web từ nhóm Tokio, xây trên middleware Tower." },
+  { name = "Actix Web", role = "Một khung web khác được dùng rộng." },
+  { name = "Tokio", role = "Runtime bất đồng bộ được dùng rộng." },
+  { name = "Serde", role = "Đọc và ghi JSON, TOML và các định dạng phổ biến." },
+]
+
+[[layers]]
+name = "Dữ liệu và lưu trữ"
+description = "Truy vấn có thể được kiểm với cơ sở dữ liệu lúc biên dịch."
+tools = [
+  { name = "SQLx", role = "Bộ SQL bất đồng bộ, đối chiếu truy vấn với cơ sở dữ liệu thật lúc biên dịch." },
+  { name = "SeaORM", role = "ORM bất đồng bộ cho thao tác CRUD và khu quản trị." },
+  { name = "PostgreSQL", role = "Cơ sở dữ liệu quan hệ mà dự án dùng mặc định." },
+  { name = "Redis", role = "Bộ nhớ đệm, phiên, giới hạn tần suất và hàng đợi." },
+]
+
+[[layers]]
+name = "Chất lượng và vận hành"
+description = "Nhật ký và bản phát hành có thể gắn vào dự án."
+tools = [
+  { name = "Cargo + Clippy", role = "Định dạng và kiểm tra mã." },
+  { name = "tracing + OpenTelemetry", role = "Nhật ký có cấu trúc, số đo và dấu vết phân tán." },
+  { name = "Docker", role = "Đóng gói chương trình vào container để triển khai." },
+  { name = "GitHub Actions", role = "Chạy kiểm thử và phát hành." },
+]

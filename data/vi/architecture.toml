@@ -1,0 +1,32 @@
+# Kiến trúc sạch (tiếng Việt).
+
+[heading]
+eyebrow = "Kiến trúc"
+title = "Kiến trúc sạch, để phần mềm vẫn dễ thay đổi."
+intro = "Mỗi dự án full-stack đi theo thiết kế phân lớp. Luật nghiệp vụ nằm ở lõi, không phụ thuộc khung, và cơ sở dữ liệu, cổng thanh toán hoặc giao diện có thể thay mà không viết lại."
+rule = "Phụ thuộc chỉ trỏ vào trong"
+tree_caption = "Bố cục dự án điển hình"
+
+[[layers]]
+crate = "web"
+name = "Lớp giao tiếp"
+tech = "Bộ xử lý Axum · Giao diện Leptos"
+responsibility = "Biến yêu cầu HTTP và sự kiện giao diện thành lời gọi tình huống. Không có luật nghiệp vụ ở đây."
+
+[[layers]]
+crate = "infrastructure"
+name = "Bộ chuyển"
+tech = "SQLx · Redis · Stripe · SMTP"
+responsibility = "Hiện thực các cổng bằng cơ sở dữ liệu và API bên ngoài thật, nên từng phần có thể thay."
+
+[[layers]]
+crate = "application"
+name = "Tình huống sử dụng"
+tech = "Cổng (trait) · Lệnh · Truy vấn"
+responsibility = "Điều phối quy trình nghiệp vụ, như gửi hỏi hàng hoặc đặt đơn, qua các cổng trừu tượng."
+
+[[layers]]
+crate = "domain"
+name = "Lõi nghiệp vụ"
+tech = "Thực thể · Đối tượng giá trị · Sự kiện"
+responsibility = "Luật nghiệp vụ thuần bằng Rust, kiểm thử nhanh và ít khi đổi."

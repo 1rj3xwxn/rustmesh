@@ -11,11 +11,11 @@ cta = "Get started"
 name = "Launch"
 price = "$299"
 price_note = "one-time"
-audience = "For a small first website."
+audience = "For a company site with product pages."
 timeline = "About 7–10 days"
 featured = false
 features = [
-  "Up to 6 pages, Zola static site",
+  "Up to 6 pages, including product pages",
   "Custom design, mobile-first",
   "Lighthouse check and on-page SEO before launch",
   "WhatsApp, inquiry form and analytics",

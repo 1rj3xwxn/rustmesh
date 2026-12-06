@@ -20,6 +20,24 @@ description = "为出口企业做多语言网站、商城和 Web 应用。"
 generate_feeds = false
 build_search_index = false
 
+[languages.vi]
+title = "RustMesh — Website cho nhà xuất khẩu"
+description = "Website đa ngôn ngữ, cửa hàng và ứng dụng web cho nhà xuất khẩu, xây bằng Rust."
+generate_feeds = false
+build_search_index = false
+
+[languages.id]
+title = "RustMesh — Situs untuk eksportir"
+description = "Situs multibahasa, toko online, dan aplikasi web untuk eksportir, dibuat dengan Rust."
+generate_feeds = false
+build_search_index = false
+
+[languages.ar]
+title = "RustMesh — مواقع للمصدّرين"
+description = "مواقع متعددة اللغات ومتاجر وتطبيقات ويب للمصدّرين، مبنية بـ Rust."
+generate_feeds = false
+build_search_index = false
+
 [extra]
 brand_name = "RustMesh"
 

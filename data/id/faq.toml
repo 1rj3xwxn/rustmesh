@@ -1,0 +1,39 @@
+# Pertanyaan yang sering diajukan (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Pertanyaan"
+title = "Ada pertanyaan? Ini jawabannya."
+more = "Masih ada pertanyaan?"
+more_cta = "Tanya kami di WhatsApp"
+
+[[items]]
+question = "Mengapa membuat situs dengan Rust, bukan WordPress?"
+answer = "Situs perusahaan biasanya halaman statis dari Zola. Toko dan area admin memakai Axum untuk API. WordPress memakai plugin dan dasbor. Penawaran menyebutkan mana yang dipakai proyek."
+
+[[items]]
+question = "Apakah Rust berlebihan untuk situs perusahaan?"
+answer = "Tidak, jika alatnya tepat. Untuk situs pemasaran dan ekspor kami memakai Zola, pembuat situs statis Rust. Halamannya berkas statis, tanpa dasbor plugin, dan bisa diletakkan di hosting statis. Rust full-stack kami simpan untuk proyek yang benar-benar membutuhkannya."
+
+[[items]]
+question = "Bisakah saya memperbarui produk dan konten sendiri?"
+answer = "Teks, gambar, dan produk diubah dengan cara yang disepakati proyek. Catatan serah terima menjelaskan caranya."
+
+[[items]]
+question = "Siapa pemilik kode dan situs?"
+answer = "Kode berada di akun GitHub Anda, dan domain didaftarkan atas nama Anda."
+
+[[items]]
+question = "Bagaimana pembayarannya?"
+answer = "Uang muka 50% untuk mulai dan 50% saat tayang. Proyek besar dibagi menjadi tahapan. Kami menerima PayPal, Wise, transfer bank, Alipay, dan WeChat Pay."
+
+[[items]]
+question = "Apakah situs saya akan muncul di Google dan bisa dipakai dengan Google Ads?"
+answer = "Situs mencakup URL yang bersih, sitemap, data terstruktur, dan tag bahasa, plus Google Analytics dan pelacakan konversi iklan. Peringkat juga bergantung pada kata kunci dan isi halaman."
+
+[[items]]
+question = "Bagaimana jika saya tidak puas dengan desainnya?"
+answer = "Anda melihat desain sebelum pengembangan. Jumlah revisi tertulis di penawaran. Setelah desain dikonfirmasi, kami membangun halaman yang sudah disepakati."
+
+[[items]]
+question = "Apa yang terjadi setelah tayang?"
+answer = "Launch mencakup 14 hari, Growth 30 hari, dan Platform 90 hari untuk suntingan kecil dan perbaikan. Setelah itu Anda bisa menambah perawatan bulanan, atau mengambil catatannya dan lanjut dengan tim Anda sendiri."

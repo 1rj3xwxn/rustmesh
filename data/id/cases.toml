@@ -1,0 +1,46 @@
+# Portofolio: situs klien yang nyata (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Hasil kerja terpilih"
+title = "Situs yang bisa Anda buka dan lihat."
+intro = "Beberapa proyek terbaru untuk pabrikan, eksportir, dan toko online. Semuanya sedang tayang, jadi klik dan coba sendiri."
+
+[[items]]
+client = "Injetron"
+industry = "Injeksi bahan bakar diesel · Ekspor B2B"
+url = "https://injetron.com/"
+image = "injetron.jpg"
+summary = "Situs industri untuk pemasok injektor diesel, dengan katalog produk dwibahasa dan tautan pertanyaan WhatsApp di samping produk."
+highlights = ["English / 中文", "Katalog produk", "Prospek WhatsApp"]
+
+[[items]]
+client = "CK PowerTech"
+industry = "Mesin rekondisi · Ekspor global"
+url = "https://rovertoyoengines.com/"
+image = "ck-powertech.jpg"
+summary = "Situs untuk pabrik yang mengirim mesin Toyota, Land Rover, dan Audi, dengan katalog kode mesin, cerita rekondisi, dan tautan penawaran."
+highlights = ["12 keluarga mesin", "Cerita proses", "Kontak banyak saluran"]
+
+[[items]]
+client = "Henan Jiuzhou Trading"
+industry = "Alat berat dan truk · Ekspor"
+url = "https://www.henanjiuzhou.cn/"
+image = "henan-jiuzhou.jpg"
+summary = "Situs untuk eksportir ekskavator, truk HOWO, dan trailer, dengan kartu produk berbasis spesifikasi, angka kepercayaan, dan perjalanan empat langkah dari pertanyaan sampai pengiriman."
+highlights = ["Kartu spesifikasi", "Angka bergerak", "Obrolan dan WhatsApp"]
+
+[[items]]
+client = "Boligold"
+industry = "Kemasan makanan · Pabrikan"
+url = "https://www.boligold.com/"
+image = "boligold.jpg"
+summary = "Situs yang dipimpin gambar untuk kemasan makanan penutup PS, PET, dan PP menurut bahan, dengan galeri penerapan dan alur OEM dari sampel sampai produksi massal."
+highlights = ["Katalog bahan", "Galeri penerapan", "Alur OEM"]
+
+[[items]]
+client = "Yunnan Chenqin Trading"
+industry = "E-commerce lintas negara"
+url = "https://yncqsmyxgs.com/"
+image = "chenqin.jpg"
+summary = "Toko banyak kategori untuk pakaian, alas kaki, kemasan, dan mesin, dengan pencarian produk, keranjang, harga multi-mata uang, dan pergantian bahasa."
+highlights = ["Cari dan keranjang", "Multi-mata uang", "Multibahasa"]

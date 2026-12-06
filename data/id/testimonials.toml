@@ -1,0 +1,22 @@
+# Hal yang bisa diperiksa pengunjung (Bahasa Indonesia).
+
+[heading]
+eyebrow = "Yang bisa dicek"
+title = "Hal yang bisa Anda verifikasi sendiri."
+intro = "Empat poin ini ditulis di penawaran dan catatan serah terima."
+
+[[items]]
+title = "Situs contoh bisa dibuka"
+text = "Setiap hasil kerja menaut ke situs yang sedang online. Anda bisa mengunjunginya."
+
+[[items]]
+title = "Lingkup dan harga lebih dulu"
+text = "Sebelum pengembangan dimulai, halaman, harga, dan jadwal dikonfirmasi secara tertulis."
+
+[[items]]
+title = "Kode ada di GitHub Anda"
+text = "Repositori berada di akun Anda, dan domain didaftarkan atas nama Anda."
+
+[[items]]
+title = "Serah terima sesuai yang dikonfirmasi"
+text = "Anda menerima halaman dan fitur yang dikonfirmasi secara tertulis."

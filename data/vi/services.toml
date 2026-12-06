@@ -1,0 +1,36 @@
+# Khối dịch vụ (tiếng Việt).
+
+[heading]
+eyebrow = "Dịch vụ"
+title = "Chúng tôi có thể làm gì."
+intro = "Trang đích, website công ty, cửa hàng và ứng dụng web. Tiến độ được viết trong báo giá."
+
+[[items]]
+icon = "globe"
+title = "Website xuất khẩu B2B"
+summary = "Website đa ngôn ngữ cho nhà sản xuất và nhà xuất khẩu, có danh mục sản phẩm, bảng thông số và liên kết hỏi hàng WhatsApp trên cùng trang."
+
+[[items]]
+icon = "bolt"
+title = "Trang đích cho quảng cáo"
+summary = "Trang tĩnh tạo bằng Zola, phù hợp Google Ads: tệp trang nhỏ, lời mời rõ, và đo chuyển đổi đã nối."
+
+[[items]]
+icon = "cart"
+title = "Cửa hàng thương mại điện tử"
+summary = "Cửa hàng với API bằng Rust, và thanh toán đa tiền tệ qua Stripe và PayPal."
+
+[[items]]
+icon = "layers"
+title = "Ứng dụng web và cổng thông tin"
+summary = "Cổng khách hàng, bảng điều khiển và hệ thống đặt chỗ xây bằng Leptos và Axum."
+
+[[items]]
+icon = "refresh"
+title = "Làm lại và chuyển nền tảng"
+summary = "Chuyển website WordPress, PHP hoặc Node từng trang. Website cũ có thể tiếp tục chạy trong lúc đó."
+
+[[items]]
+icon = "wrench"
+title = "Gói chăm sóc và phát triển"
+summary = "Kiểm tra bảo mật hàng tháng, theo dõi thời gian hoạt động, cập nhật nội dung và sao lưu định kỳ sau khi lên sóng."

@@ -1,17 +1,22 @@
 # RustMesh 官网
 
-用 Rust 生态的静态站点生成器 [Zola](https://www.getzola.org/) 构建的中英双语营销网站，通过 GitHub Actions 自动部署到 GitHub Pages。
+用 Rust 生态的静态站点生成器 [Zola](https://www.getzola.org/) 构建的多语言营销网站，通过 GitHub Actions 自动部署到 GitHub Pages。
 
-- 英文版：`/`
-- 中文版：`/zh/`
+- 英文：`/`
+- 中文：`/zh/`
+- 越南语：`/vi/`
+- 印尼语：`/id/`
+- 阿拉伯语：`/ar/`
+
+浏览器语言会打开对应版本。访客在页头手动选过语言之后，以后都用他选的语言。搜索引擎爬虫不会被跳转。
 
 ## 项目结构
 
 ```
 config.toml              技术配置：域名、语言、WhatsApp 号码、Google Ads / GA4 ID
 data/
-  en/                    英文内容（每个页面区块一个文件）
-  zh/                    中文内容（与 en/ 一一对应）
+  en/ zh/ vi/ id/ ar/    各语言内容（每个页面区块一个文件，结构相同）
+  languages.toml         语言开关上的名称、文字方向和 hreflang
     site.toml            导航、首屏、统计数字、承诺、联系表单、页脚
     cases.toml           案例
     testimonials.toml    客户评价
